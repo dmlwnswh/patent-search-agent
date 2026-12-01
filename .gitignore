@@ -22,6 +22,7 @@
 /data/*
 !/data/queries/
 !/data/qrels/
+!/data/evaluation_cases_50.csv
 
 # Publish the current report; render files and old drafts stay local.
 /reports/*
@@ -45,6 +46,7 @@
 !/docs/publishing.md
 !/docs/project_structure.md
 !/docs/experiment_history.md
+!/docs/evaluation_cases_50.html
 
 # Never include environments, credentials, sessions, caches, or generated logs.
 **/.venv/

@@ -151,7 +151,7 @@ docker stop patent-search-web
 
 ## 평가데이터
 
-**50개 사례 목록:** [질문·정답 HTML](docs/evaluation_cases_50.html) · [50행 CSV](data/evaluation_cases_50.csv). HT01~HT50의 단어형·문장형 질문과 관련 특허 등급을 의도별로 묶은 열람용 자료. 두 파일은 로컬에 있으며 현재 `.gitignore`의 공개 대상에서는 제외되어 있다. 공개 평가 원본은 `data/queries/test.jsonl`과 `data/qrels/test.csv`.
+**50개 사례 목록:** [질문·정답 HTML](docs/evaluation_cases_50.html) · [50행 CSV](data/evaluation_cases_50.csv). HT01~HT50의 단어형·문장형 질문과 관련 특허 등급을 의도별로 묶은 열람용 자료. CSV는 GitHub에서 열람할 수 있다. HTML은 다운로드한 뒤 브라우저에서 연다. 공개 평가 원본은 `data/queries/test.jsonl`과 `data/qrels/test.csv`.
 
 짧은 키워드 입력과 기술 조건을 풀어 쓴 문장 입력의 검색 성능을 비교하기 위한 데이터.
 
