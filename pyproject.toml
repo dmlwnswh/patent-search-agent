@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patent-search-agent"
+dynamic = ["version"]
+description = "Patent retrieval, batch evidence review, and reproducible evaluation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.3.5",
+    "scipy==1.16.3",
+    "scikit-learn==1.7.2",
+    "threadpoolctl>=3.1,<4",
+]
+
+[project.scripts]
+patent-search = "patent_search.web:main"
+patent-search-evaluate = "patent_search.verify_results:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"patent_search" = ["*.mjs", "**/*.mjs"]
+
+[tool.setuptools.dynamic]
+version = {attr = "patent_search.__version__"}

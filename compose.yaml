@@ -1,0 +1,28 @@
+name: patent-search-course
+services:
+  patent:
+    build: .
+    image: patent-search-course:local
+    init: true
+    working_dir: /project
+    ports:
+      - "127.0.0.1:8765:8765"
+    healthcheck:
+      test: ["CMD", "/opt/patent-venv/bin/python", "docker/healthcheck.py"]
+      interval: 5s
+      timeout: 3s
+      start_period: 30s
+      retries: 12
+    environment:
+      PYTHONPATH: /project/src
+      PI_OFFLINE: "1"
+      PI_CODING_AGENT_DIR: /auth
+      PATENT_PYTHON: /opt/patent-venv/bin/python
+    volumes:
+      - .:/project
+      - ../.pi/subscription:/auth
+      - course-home:/home/uos:ro
+volumes:
+  course-home:
+    external: true
+    name: lecture-nlp-2026-prompt_uos-home

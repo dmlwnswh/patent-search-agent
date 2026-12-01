@@ -1,0 +1,997 @@
+{
+  "method": "bm25",
+  "config": {
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "mixed",
+    "top_k": 10
+  },
+  "corpus_sha256": "b82a0c0f3751be88cc36ca5cc646971e6739dab6eda273a6692b4d45eb99d6d6",
+  "corpus_documents": 49787,
+  "queries_sha256": "b3d220973905ec442ac33513d40b765a66397d035f69caabe11c96b29439dbf6",
+  "original_queries_sha256": "b3d220973905ec442ac33513d40b765a66397d035f69caabe11c96b29439dbf6",
+  "results": [
+    {
+      "query_id": "HD01_keywords",
+      "intent_id": "HD01",
+      "input_type": "keywords",
+      "query": "양자 사용 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2006547648b2"
+        },
+        {
+          "rank": 2,
+          "document_id": "jp2018536473b2"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2021562774a"
+        },
+        {
+          "rank": 4,
+          "document_id": "jp2018503168b2"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20207014362a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20227029821a"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2021528848a"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2020031512a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20237024872a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150011352b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD01_sentence",
+      "intent_id": "HD01",
+      "input_type": "sentence",
+      "query": "양자를 사용한 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2002129369a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140074442b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20047020939a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20107016361a"
+        },
+        {
+          "rank": 5,
+          "document_id": "jp2022570188a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100078612a"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2006519164b2"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2006547648b2"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20010065336b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170015783a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD02_keywords",
+      "intent_id": "HD02",
+      "input_type": "keywords",
+      "query": "무선통신 데이터 블록 묶음 분할 부분 재전송",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20167016855a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20040013992b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20160177820b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20130161577b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170056400b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150151268b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20067011456b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180147876a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20020039062b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20197032688a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD02_sentence",
+      "intent_id": "HD02",
+      "input_type": "sentence",
+      "query": "무선통신에서 전체 데이터를 다시 보내지 않도록, 데이터 블록을 여러 묶음으로 나눠 필요한 부분만 재전송하는 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20060124277b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100075811a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20160177820b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180004662b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130127523b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20030053656a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180092073b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20050007476b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200181848a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170030765a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD03_keywords",
+      "intent_id": "HD03",
+      "input_type": "keywords",
+      "query": "유도무기 비행 위치·자세 실시간 계산 영상 연동 무중단 반복 시뮬레이션",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150134057b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190128512b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20110087043b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190024650b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20110022081b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160128226a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160016454a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180164470b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200140383b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20040052998a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD03_sentence",
+      "intent_id": "HD03",
+      "input_type": "sentence",
+      "query": "유도무기의 비행 위치와 자세를 실시간으로 계산해 영상으로 만들고, 끊김 없이 반복해서 시험할 수 있는 시뮬레이션 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150134057b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180164470b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20110087043b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160016454a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190128512b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160148962b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20040052998a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20217028604a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20160179358b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20100139612b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD04_keywords",
+      "intent_id": "HD04",
+      "input_type": "keywords",
+      "query": "산업용 이송로봇 로봇팔 볼 조인트 고속 동작 이탈 방지 구조",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180170882b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110071974a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140066701a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20020050074a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210136175a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190074949a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20060027936b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20220137194a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140056830a"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2003433977b2"
+        }
+      ]
+    },
+    {
+      "query_id": "HD04_sentence",
+      "intent_id": "HD04",
+      "input_type": "sentence",
+      "query": "산업용 이송로봇이 고속으로 움직여도 로봇팔의 볼 조인트 연결부가 빠지지 않게 하는 구조",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180170882b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210136175a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20060027936b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20237014811a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180121293b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20180087129a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20210068995b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130081534b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20020050074a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20110071974a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD05_keywords",
+      "intent_id": "HD05",
+      "input_type": "keywords",
+      "query": "식품·음료 강화용 대두 단백질 염 무첨가 물 추출 산성 처리 콩 냄새 저감",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2017511737b2"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20197015665a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20207027061a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200080108a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20030025873a"
+        },
+        {
+          "rank": 6,
+          "document_id": "jp2019571029a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180162242b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2000115719b2"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200175990a"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2010545578b2"
+        }
+      ]
+    },
+    {
+      "query_id": "HD05_sentence",
+      "intent_id": "HD05",
+      "input_type": "sentence",
+      "query": "식품이나 음료에 넣을 수 있도록, 염을 첨가하지 않고 물 추출과 산성 처리를 거쳐 콩 냄새를 줄인 대두 단백질을 만드는 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2017511737b2"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200080108a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20197015665a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20070010022b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20090129560b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "jp2000115719b2"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20120008815b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20080053193b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2002578739a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20050127849b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD06_keywords",
+      "intent_id": "HD06",
+      "input_type": "keywords",
+      "query": "인간 PILRA 항체 리간드 결합 차단 세포 표면 PILRA 감소 골수세포 기능장애 질환 치료",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20227030339a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20207013832a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20217005568a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20057021759a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20157001415a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20077010847a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20187014634a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20167018695a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20217040138a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20027014707a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD06_sentence",
+      "intent_id": "HD06",
+      "input_type": "sentence",
+      "query": "리간드 결합을 막고 세포 표면의 PILRA를 줄여, 골수 세포 기능장애 관련 질환 치료에 쓸 수 있는 인간 PILRA 항체",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20227030339a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20217005568a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20207013832a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20057021759a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20027014707a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20167018695a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20087005824a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20217004579a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20227019520a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20097007903a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD07_keywords",
+      "intent_id": "HD07",
+      "input_type": "keywords",
+      "query": "탄소섬유 랜덤 매트 섬유다발 비율·크기·두께 제어 복합재 인장강도 향상",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20147021432b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20170048661a"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2019210010a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20207006680b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "jp2019072112b2"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160074533b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170053631b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180021225a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180042046b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200021866a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD07_sentence",
+      "intent_id": "HD07",
+      "input_type": "sentence",
+      "query": "탄소섬유 다발의 비율, 크기, 두께를 조절해 복합재의 인장강도를 높이는 랜덤 매트 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20147021432b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20170048661a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20207006680b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120096651b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180021225a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20110015555b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2019210010a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170053631b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20030007308a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20120097146b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD08_keywords",
+      "intent_id": "HD08",
+      "input_type": "keywords",
+      "query": "연료전지 DME 수증기 플라즈마 반응 수소 생산 발전",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180112205b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180110534a"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2003287451b2"
+        },
+        {
+          "rank": 4,
+          "document_id": "jp2020515946b2"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220133957b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200008383a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20100042446b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20140157501b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140028263b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190026864b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD08_sentence",
+      "intent_id": "HD08",
+      "input_type": "sentence",
+      "query": "DME와 수증기 플라즈마를 반응시켜 수소를 만들고, 그 수소로 연료전지에서 전기를 생산하는 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180110534a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180112205b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140028263b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "jp2003287451b2"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220133957b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150093042b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200008383a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20100042446b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190162281a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20110033460b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HD09_keywords",
+      "intent_id": "HD09",
+      "input_type": "keywords",
+      "query": "수직이착륙 고정익 무인기 추력 크기 제어 기울기 조절 추력부 방향 고정 전진",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200163025b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190084226b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150175399b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180064756b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140158338b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190153242b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200144458b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20000014650a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190065282b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20207011615a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD09_sentence",
+      "intent_id": "HD09",
+      "input_type": "sentence",
+      "query": "추력부의 방향을 바꾸지 않고 추력 크기로 기체 기울기를 조절해 수직 이착륙과 전진을 하는 고정익 무인기",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200163025b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20150175399b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180064756b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190084226b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170125497a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200144458b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170091648b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210065167b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210055400b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20207011615a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD10_keywords",
+      "intent_id": "HD10",
+      "input_type": "keywords",
+      "query": "인공신경망 하수관 월류량 2차원 침수지도 결합 침수 범위 실시간 예측",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190098351b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190050607b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20160140054b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200085021b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210131435b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200142702a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200029647b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190153853b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150184703a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210059062a"
+        }
+      ]
+    },
+    {
+      "query_id": "HD10_sentence",
+      "intent_id": "HD10",
+      "input_type": "sentence",
+      "query": "인공신경망으로 예측한 하수관 월류량과 2차원 침수지도를 결합해 특정 지역의 침수 범위를 실시간으로 예측하는 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190098351b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190050607b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190153853b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200085021b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200142702a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210171635a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160140054b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190133278b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20130119101a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190159999b1"
+        }
+      ]
+    }
+  ],
+  "scope": "published_ranks_for_score_reproduction_not_new_model_execution",
+  "original_method": "bm25"
+}

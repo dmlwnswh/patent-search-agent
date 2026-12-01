@@ -1,0 +1,20 @@
+{"query_id": "HD01_keywords", "intent_id": "HD01", "split": "development", "input_type": "keywords", "text": "양자 사용 기술", "author": "UIJUN"}
+{"query_id": "HD01_sentence", "intent_id": "HD01", "split": "development", "input_type": "sentence", "text": "양자를 사용한 기술", "author": "UIJUN"}
+{"query_id": "HD02_keywords", "intent_id": "HD02", "split": "development", "input_type": "keywords", "text": "무선통신 데이터 블록 묶음 분할 부분 재전송", "author": "UIJUN"}
+{"query_id": "HD02_sentence", "intent_id": "HD02", "split": "development", "input_type": "sentence", "text": "무선통신에서 전체 데이터를 다시 보내지 않도록, 데이터 블록을 여러 묶음으로 나눠 필요한 부분만 재전송하는 기술", "author": "UIJUN"}
+{"query_id": "HD03_keywords", "intent_id": "HD03", "split": "development", "input_type": "keywords", "text": "유도무기 비행 위치·자세 실시간 계산 영상 연동 무중단 반복 시뮬레이션", "author": "UIJUN"}
+{"query_id": "HD03_sentence", "intent_id": "HD03", "split": "development", "input_type": "sentence", "text": "유도무기의 비행 위치와 자세를 실시간으로 계산해 영상으로 만들고, 끊김 없이 반복해서 시험할 수 있는 시뮬레이션 기술", "author": "UIJUN"}
+{"query_id": "HD04_keywords", "intent_id": "HD04", "split": "development", "input_type": "keywords", "text": "산업용 이송로봇 로봇팔 볼 조인트 고속 동작 이탈 방지 구조", "author": "UIJUN"}
+{"query_id": "HD04_sentence", "intent_id": "HD04", "split": "development", "input_type": "sentence", "text": "산업용 이송로봇이 고속으로 움직여도 로봇팔의 볼 조인트 연결부가 빠지지 않게 하는 구조", "author": "UIJUN"}
+{"query_id": "HD05_keywords", "intent_id": "HD05", "split": "development", "input_type": "keywords", "text": "식품·음료 강화용 대두 단백질 염 무첨가 물 추출 산성 처리 콩 냄새 저감", "author": "UIJUN"}
+{"query_id": "HD05_sentence", "intent_id": "HD05", "split": "development", "input_type": "sentence", "text": "식품이나 음료에 넣을 수 있도록, 염을 첨가하지 않고 물 추출과 산성 처리를 거쳐 콩 냄새를 줄인 대두 단백질을 만드는 기술", "author": "UIJUN"}
+{"query_id": "HD06_keywords", "intent_id": "HD06", "split": "development", "input_type": "keywords", "text": "인간 PILRA 항체 리간드 결합 차단 세포 표면 PILRA 감소 골수세포 기능장애 질환 치료", "author": "UIJUN"}
+{"query_id": "HD06_sentence", "intent_id": "HD06", "split": "development", "input_type": "sentence", "text": "리간드 결합을 막고 세포 표면의 PILRA를 줄여, 골수 세포 기능장애 관련 질환 치료에 쓸 수 있는 인간 PILRA 항체", "author": "UIJUN"}
+{"query_id": "HD07_keywords", "intent_id": "HD07", "split": "development", "input_type": "keywords", "text": "탄소섬유 랜덤 매트 섬유다발 비율·크기·두께 제어 복합재 인장강도 향상", "author": "UIJUN"}
+{"query_id": "HD07_sentence", "intent_id": "HD07", "split": "development", "input_type": "sentence", "text": "탄소섬유 다발의 비율, 크기, 두께를 조절해 복합재의 인장강도를 높이는 랜덤 매트 기술", "author": "UIJUN"}
+{"query_id": "HD08_keywords", "intent_id": "HD08", "split": "development", "input_type": "keywords", "text": "연료전지 DME 수증기 플라즈마 반응 수소 생산 발전", "author": "UIJUN"}
+{"query_id": "HD08_sentence", "intent_id": "HD08", "split": "development", "input_type": "sentence", "text": "DME와 수증기 플라즈마를 반응시켜 수소를 만들고, 그 수소로 연료전지에서 전기를 생산하는 기술", "author": "UIJUN"}
+{"query_id": "HD09_keywords", "intent_id": "HD09", "split": "development", "input_type": "keywords", "text": "수직이착륙 고정익 무인기 추력 크기 제어 기울기 조절 추력부 방향 고정 전진", "author": "UIJUN"}
+{"query_id": "HD09_sentence", "intent_id": "HD09", "split": "development", "input_type": "sentence", "text": "추력부의 방향을 바꾸지 않고 추력 크기로 기체 기울기를 조절해 수직 이착륙과 전진을 하는 고정익 무인기", "author": "UIJUN"}
+{"query_id": "HD10_keywords", "intent_id": "HD10", "split": "development", "input_type": "keywords", "text": "인공신경망 하수관 월류량 2차원 침수지도 결합 침수 범위 실시간 예측", "author": "UIJUN"}
+{"query_id": "HD10_sentence", "intent_id": "HD10", "split": "development", "input_type": "sentence", "text": "인공신경망으로 예측한 하수관 월류량과 2차원 침수지도를 결합해 특정 지역의 침수 범위를 실시간으로 예측하는 기술", "author": "UIJUN"}

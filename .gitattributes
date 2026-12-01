@@ -1,0 +1,5 @@
+# Preserve the exact bytes used by the recorded source/query/artifact hashes.
+# In particular, do not let core.autocrlf alter verified snapshots on checkout.
+* -text
+*.docx binary
+*.pdf binary

@@ -1,0 +1,19 @@
+{
+  "development_intents": 10,
+  "development_queries": 20,
+  "test_intents": 50,
+  "test_queries": 100,
+  "author_counts": {
+    "UIJUN": 60
+  },
+  "authoring": "User-edited source-grounded Markdown; early AI draft benchmark is separate.",
+  "final_additional_judgments": "780 pairs read and judged directly, confirmed by the author on 2026-12-01.",
+  "final_grade_counts": {
+    "0": 526,
+    "1": 249,
+    "2": 55
+  },
+  "independent_review": false,
+  "source_patent_corpus_included": false,
+  "quotations_and_judgment_rationales_included": false
+}

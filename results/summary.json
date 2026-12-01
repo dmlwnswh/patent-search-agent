@@ -1,0 +1,81 @@
+{
+  "k": 5,
+  "gain": "2^grade-1",
+  "methods": {
+    "development": {
+      "baseline": {
+        "run": "development/baseline.json",
+        "expected_metrics": {
+          "precision@5": 0.62,
+          "recall@5": 0.540782967032967,
+          "ndcg@5": 0.8123779210339427
+        },
+        "original_experiment_id": "BM25"
+      },
+      "single_reader_budget4": {
+        "run": "development/single_reader_budget4.json",
+        "expected_metrics": {
+          "precision@5": 0.24000000000000002,
+          "recall@5": 0.21770604395604395,
+          "ndcg@5": 0.6204910384386877
+        },
+        "original_experiment_id": "v03_budget4"
+      },
+      "single_reader_budget8": {
+        "run": "development/single_reader_budget8.json",
+        "expected_metrics": {
+          "precision@5": 0.31,
+          "recall@5": 0.26395604395604394,
+          "ndcg@5": 0.683789017339744
+        },
+        "original_experiment_id": "v03_budget8"
+      },
+      "batch_reranker": {
+        "run": "development/batch_reranker.json",
+        "expected_metrics": {
+          "precision@5": 0.6900000000000001,
+          "recall@5": 0.5697115384615384,
+          "ndcg@5": 0.8892438273601639
+        },
+        "original_experiment_id": "v05a_budget4"
+      }
+    },
+    "test": {
+      "baseline": {
+        "run": "test/baseline.json",
+        "expected_metrics": {
+          "precision@5": 0.53,
+          "recall@5": 0.5171075582913818,
+          "ndcg@5": 0.7897742552714735
+        },
+        "original_experiment_id": "BM25"
+      },
+      "batch_reranker": {
+        "run": "test/batch_reranker.json",
+        "expected_metrics": {
+          "precision@5": 0.59,
+          "recall@5": 0.5678780516868752,
+          "ndcg@5": 0.8524075667172758
+        },
+        "original_experiment_id": "v05A"
+      }
+    }
+  },
+  "scope": "separate_fixed_judged_pools_for_development_and_test",
+  "judged_pairs": {
+    "development": 182,
+    "test": 830
+  },
+  "global_recall": null,
+  "global_ndcg": null,
+  "final_validation_counts": {
+    "valid": 98,
+    "execution_failure": 1,
+    "invalid_trace": 1
+  },
+  "final_citation_validation_counts": {
+    "pass": 89,
+    "not_evaluated": 2,
+    "fail": 9
+  }
+}
