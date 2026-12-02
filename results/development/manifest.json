@@ -1,0 +1,69 @@
+{
+  "layout_version": "2",
+  "version": "development",
+  "artifacts_sha256": {
+    "results/development/baseline.json": "a7555754f7b2071be3fddbab1af41bda3a373d8de53a517a7f7e34c38624b624",
+    "results/development/batch_reranker.json": "095f85b372e4e2f5938e08a09de104538f6dabc427ee96d6a08a9a3c4b9fab72",
+    "results/development/configuration.json": "0658d3f473db9739ef3300d8c98756f8e0195c48b8a8b26355fe78873c6be019",
+    "results/development/dataset_summary.json": "fee0c313e31c4494d1ff445ec584bcf0e751a6acfcbe87f57e5e3a961ecae407",
+    "results/development/single_reader_budget4.json": "67918eea9d779398931f3de36fccd43afce58d13cf4518aed079d9e3961a48df",
+    "results/development/single_reader_budget8.json": "4b999040ae84d9970da453c4d7d35440002bbad758c2a4564d56fb85bd50509e",
+    "results/development/summary.json": "ec6d8082f0527f0e1fffda6a4dfa51e70656f0ad15c9908fc513366f440d96c6",
+    "data/queries/development.jsonl": "b3d220973905ec442ac33513d40b765a66397d035f69caabe11c96b29439dbf6",
+    "data/qrels/development.csv": "a1dc3f9825d299596e731903f7be5dffcf6fc95594970bab3e7d76eec74b9aeb"
+  },
+  "historical_source_sha256": {
+    "runs/v05a_comparison_20261201/comparison.json": "50dd195fdb8c16dbd4426166e3275414136db68d1ee0bdd76ea461b790592297",
+    "runs/final_test_20261201/evaluation/comparison.json": "efd76006bb4284f6ad13ce17de7af31bd118f316b27a71bd99aa9b80c3bd6c00",
+    "runs/final_test_20261201/v05a_budget4/manifest.json": "6cdec1c086e1901e9d036f5ea5151aeacda22c69492c1cb540eac8c5609a85cb",
+    "runs/final_test_20261201/frozen_config.json": "470668406850fbc63c306561c5041501b90aba4cf0dbc8410c1472d245d29af6",
+    "data/patent_human_authoring_v01/human_qrels_partial.csv": "d7dcf55b79736a9e4a7322d7e787e1d6d151b4319a531fcb88252847a90e51f2",
+    "runs/final_test_20261201/evaluation/human_qrels.csv": "31bf594654cc46b215025a20475b400a11d910c08d3acf7c8bbaecf262db4642",
+    "data\\patent_human_authoring_v01\\development_queries.jsonl": "b3d220973905ec442ac33513d40b765a66397d035f69caabe11c96b29439dbf6",
+    "runs/topk_evaluation_readiness_20261201/bm25_run.json": "d0f71114f844759d85fc44b8fec7451852c111cecf3af6339b14dea3b3929eec",
+    "runs/v03_dev4/results.json": "cc78a9e1de9a17489c0ed74777db589bc96316c970a47f138ae427ae93b1fab3",
+    "runs/v03_dev8_restart1/results.json": "24e57eace53c0d4ab0e560ffe0c53dddad95e72ce26cfe126be7aa8b7b2df33c",
+    "runs/v05a_dev4_r3/results.json": "a9e545f1c129851834d2a98ad47ecd5dadfa084c733ad737cf11130c2db1c22c",
+    "data\\patent_human_authoring_v01\\test_queries.jsonl": "c81948f5c2b6d77f7e2fe37c939fc25f6e660139837632d3e65221078e5ed302",
+    "runs/final_test_20261201/bm25_top10.json": "f9cc7f19b0849a084216d6ec1530f446f4af045bf29c670aac59a9e1557cb5aa",
+    "runs/final_test_20261201/v05a_budget4/results.json": "bd2814a419e22f27d83aa8f2e672a94d18ea2047f130130933eca196926d7214",
+    "data\\patent_human_authoring_v01\\authoring_cases.jsonl": "ee2952d302e2ae9b89a64c2e1aab72e9124bc0a6c67563f53dd84d02e09366c7"
+  },
+  "previous_manifest_sha256": "92f0dc02ad39fbcc0dbef072038be7247d922b2ae7f61618c553ffafd011c286",
+  "previous_artifacts_sha256": {
+    "results/configuration.json": "e0235e8c5433dcffbc3675d86513223b86d78295918bb6949f828d56d239d3cb",
+    "results/dataset_summary.json": "e2157cb980b8cd06b8c94751e87196d7746ef7889fed73bbefa7e0dbb2b06764",
+    "results/development/baseline.json": "a7555754f7b2071be3fddbab1af41bda3a373d8de53a517a7f7e34c38624b624",
+    "results/development/batch_reranker.json": "095f85b372e4e2f5938e08a09de104538f6dabc427ee96d6a08a9a3c4b9fab72",
+    "results/development/single_reader_budget4.json": "67918eea9d779398931f3de36fccd43afce58d13cf4518aed079d9e3961a48df",
+    "results/development/single_reader_budget8.json": "4b999040ae84d9970da453c4d7d35440002bbad758c2a4564d56fb85bd50509e",
+    "results/summary.json": "e8a1a8f3408e57893eaa776abf205f82a605ae1082ca8184bad8e7cf9aaeccc0",
+    "results/test/baseline.json": "1679891bc0ef1e559ba6fb0b910fa8503238b2fd31ca77cc7e5dc439125ab7bb",
+    "results/test/batch_reranker.json": "1b152d63c9b9895730995b8f44fecae1c43149e81cf39c2d97ba943b1de72d90",
+    "data/queries/development.jsonl": "b3d220973905ec442ac33513d40b765a66397d035f69caabe11c96b29439dbf6",
+    "data/queries/test.jsonl": "c81948f5c2b6d77f7e2fe37c939fc25f6e660139837632d3e65221078e5ed302",
+    "data/qrels/development.csv": "a1dc3f9825d299596e731903f7be5dffcf6fc95594970bab3e7d76eec74b9aeb",
+    "data/qrels/test.csv": "dffd0f6e3cb994e01899ebfd4dcae1d024ca0cb9122f6eefdb645725c3963075"
+  },
+  "migration": {
+    "date": "2026-12-03",
+    "path_changes": {
+      "data/queries/test.jsonl": "data/queries/test_v1.jsonl",
+      "data/qrels/test.csv": "data/qrels/test_v1.csv",
+      "data/evaluation_cases_50.csv": "data/cases/test_v1.csv",
+      "results/v2/evaluation_cases_50.csv": "data/cases/test_v2.csv",
+      "results/v2/qrels.csv": "data/qrels/test_v2.csv",
+      "results/v2/queries.jsonl": "data/queries/test_v2.jsonl",
+      "results/test/baseline.json": "results/v1/baseline.json",
+      "results/test/batch_reranker.json": "results/v1/batch_reranker.json",
+      "results/v2/test/baseline.json": "results/v2/baseline.json",
+      "results/v2/test/batch_reranker.json": "results/v2/batch_reranker.json",
+      "results/v2/v1_v2_comparison.json": "results/v1_v2_comparison.json",
+      "results/configuration.json": "results/v1/configuration.json",
+      "results/dataset_summary.json": "results/v1/dataset_summary.json"
+    },
+    "grades_and_rankings_changed": false,
+    "v1_reviewer_change": "UIJUN to AI:Codex before restructuring; no grade changes",
+    "original_files": "Git history and ignored tmp/layout_20261203_before"
+  }
+}

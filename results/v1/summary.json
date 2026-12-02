@@ -1,0 +1,93 @@
+{
+  "version": "v1",
+  "queries": 100,
+  "intents": 50,
+  "judged_pairs": 830,
+  "methods": {
+    "baseline": {
+      "run": "baseline.json",
+      "groups": {
+        "overall": {
+          "queries": 100,
+          "precision@5": 0.53,
+          "precision@5_defined_queries": 100,
+          "recall@5": 0.5171075582913818,
+          "recall@5_defined_queries": 100,
+          "ndcg@5": 0.7897742552714735,
+          "ndcg@5_defined_queries": 100,
+          "dcg@5": 3.680534252726345
+        },
+        "keywords": {
+          "queries": 50,
+          "precision@5": 0.58,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.5617763200851436,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.8473109371955999,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 3.93118462207274
+        },
+        "sentence": {
+          "queries": 50,
+          "precision@5": 0.48,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.47243879649762,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.732237573347347,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 3.42988388337995
+        }
+      }
+    },
+    "batch_reranker": {
+      "run": "batch_reranker.json",
+      "groups": {
+        "overall": {
+          "queries": 100,
+          "precision@5": 0.59,
+          "precision@5_defined_queries": 100,
+          "recall@5": 0.5678780516868752,
+          "recall@5_defined_queries": 100,
+          "ndcg@5": 0.8524075667172758,
+          "ndcg@5_defined_queries": 100,
+          "dcg@5": 3.9703154053441754
+        },
+        "keywords": {
+          "queries": 50,
+          "precision@5": 0.636,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.6068542421630657,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.8929437701714185,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 4.155143255970521
+        },
+        "sentence": {
+          "queries": 50,
+          "precision@5": 0.544,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.5289018612106847,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.8118713632631332,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 3.78548755471783
+        }
+      }
+    }
+  },
+  "global_recall": null,
+  "global_ndcg": null,
+  "primary": "macro Precision@5; denominator 5; failures empty",
+  "scope": "fixed intent pool for this experiment only",
+  "gain": "2^grade-1",
+  "validation_counts": {
+    "valid": 98,
+    "execution_failure": 1,
+    "invalid_trace": 1
+  },
+  "citation_validation_counts": {
+    "pass": 89,
+    "not_evaluated": 2,
+    "fail": 9
+  }
+}

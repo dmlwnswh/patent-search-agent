@@ -1,24 +1,23 @@
-
-{"query_id":"HT01_keywords","intent_id":"HT01","split":"test","input_type":"keywords","text":"해양구조물 해수 청수 자동 공급 전환","author": "조의준"}
-{"query_id":"HT01_sentence","intent_id":"HT01","split":"test","input_type":"sentence","text":"해양구조물에서 바닷물과 담수의 공급을 자동으로 전환할 수 있을까?","author": "조의준"}
-{"query_id":"HT02_keywords","intent_id":"HT02","split":"test","input_type":"keywords","text":"OLED 전극 연결부 신뢰성 개선","author": "조의준"}
-{"query_id":"HT02_sentence","intent_id":"HT02","split":"test","input_type":"sentence","text":"OLED 전극 연결부의 신뢰성을 높이는 구조를 찾고 싶어.","author": "조의준"}
-{"query_id":"HT03_keywords","intent_id":"HT03","split":"test","input_type":"keywords","text":"광산 갱도 깊이 지반침하 예측","author": "조의준"}
-{"query_id":"HT03_sentence","intent_id":"HT03","split":"test","input_type":"sentence","text":"광산의 갱도 깊이를 이용해서 지반침하 위험을 예측할 수 있나?","author": "조의준"}
-{"query_id":"HT04_keywords","intent_id":"HT04","split":"test","input_type":"keywords","text":"국방 영상 추적 기술","author": "조의준"}
-{"query_id":"HT04_sentence","intent_id":"HT04","split":"test","input_type":"sentence","text":"국방 분야에서 사용되는 영상 추적 기술에 대해 알고 싶어.","author": "조의준"}
-{"query_id":"HT05_keywords","intent_id":"HT05","split":"test","input_type":"keywords","text":"비정형 건축 패널 3D 프린팅 시간 단축","author": "조의준"}
-{"query_id":"HT05_sentence","intent_id":"HT05","split":"test","input_type":"sentence","text":"3D 프린터로 비정형 건축 패널을 빠르게 생산하는 방법","author": "조의준"}
-{"query_id":"HT06_keywords","intent_id":"HT06","split":"test","input_type":"keywords","text":"가축 깔짚 분뇨 악취 감소","author": "조의준"}
-{"query_id":"HT06_sentence","intent_id":"HT06","split":"test","input_type":"sentence","text":"축사 바닥에 사용하는 깔짚으로 가축 분뇨 냄새를 줄일 수 있을까?","author": "조의준"}
-{"query_id":"HT07_keywords","intent_id":"HT07","split":"test","input_type":"keywords","text":"누워서 사용하는 손가락 재활기구","author": "조의준"}
-{"query_id":"HT07_sentence","intent_id":"HT07","split":"test","input_type":"sentence","text":"누워서도 손가락 재활운동을 할 수 있는 기구를 찾고 있어.","author": "조의준"}
-{"query_id":"HT08_keywords","intent_id":"HT08","split":"test","input_type":"keywords","text":"바닥용 고강도 미끄럼 방지 에폭시","author": "조의준"}
-{"query_id":"HT08_sentence","intent_id":"HT08","split":"test","input_type":"sentence","text":"강도가 높으면서 미끄럼 방지도 되는 바닥용 에폭시 도료가 있을까?","author": "조의준"}
-{"query_id":"HT09_keywords","intent_id":"HT09","split":"test","input_type":"keywords","text":"좁은 공간 검사 보수 로봇팔","author": "조의준"}
-{"query_id":"HT09_sentence","intent_id":"HT09","split":"test","input_type":"sentence","text":"좁은 공간에서 검사나 보수 작업을 할 수 있는 로봇팔을 찾고 있어.","author": "조의준"}
-{"query_id":"HT10_keywords","intent_id":"HT10","split":"test","input_type":"keywords","text":"액화가스 저장탱크 증발가스 감소","author": "조의준"}
-{"query_id":"HT10_sentence","intent_id":"HT10","split":"test","input_type":"sentence","text":"액화가스 저장탱크에서 발생하는 증발가스를 줄이는 방법이 궁금해.","author": "조의준"}
+{"query_id": "HT01_keywords", "intent_id": "HT01", "split": "test", "input_type": "keywords", "text": "해양구조물 해수 청수 자동 공급 전환", "author": "조의준"}
+{"query_id": "HT01_sentence", "intent_id": "HT01", "split": "test", "input_type": "sentence", "text": "해양구조물에서 바닷물과 담수의 공급을 자동으로 전환할 수 있을까?", "author": "조의준"}
+{"query_id": "HT02_keywords", "intent_id": "HT02", "split": "test", "input_type": "keywords", "text": "OLED 전극 연결부 신뢰성 개선", "author": "조의준"}
+{"query_id": "HT02_sentence", "intent_id": "HT02", "split": "test", "input_type": "sentence", "text": "OLED 전극 연결부의 신뢰성을 높이는 구조를 찾고 싶어.", "author": "조의준"}
+{"query_id": "HT03_keywords", "intent_id": "HT03", "split": "test", "input_type": "keywords", "text": "광산 갱도 깊이 지반침하 예측", "author": "조의준"}
+{"query_id": "HT03_sentence", "intent_id": "HT03", "split": "test", "input_type": "sentence", "text": "광산의 갱도 깊이를 이용해서 지반침하 위험을 예측할 수 있나?", "author": "조의준"}
+{"query_id": "HT04_keywords", "intent_id": "HT04", "split": "test", "input_type": "keywords", "text": "국방 영상 추적 기술", "author": "조의준"}
+{"query_id": "HT04_sentence", "intent_id": "HT04", "split": "test", "input_type": "sentence", "text": "국방 분야에서 사용되는 영상 추적 기술에 대해 알고 싶어.", "author": "조의준"}
+{"query_id": "HT05_keywords", "intent_id": "HT05", "split": "test", "input_type": "keywords", "text": "비정형 건축 패널 3D 프린팅 시간 단축", "author": "조의준"}
+{"query_id": "HT05_sentence", "intent_id": "HT05", "split": "test", "input_type": "sentence", "text": "3D 프린터로 비정형 건축 패널을 빠르게 생산하는 방법", "author": "조의준"}
+{"query_id": "HT06_keywords", "intent_id": "HT06", "split": "test", "input_type": "keywords", "text": "가축 깔짚 분뇨 악취 감소", "author": "조의준"}
+{"query_id": "HT06_sentence", "intent_id": "HT06", "split": "test", "input_type": "sentence", "text": "축사 바닥에 사용하는 깔짚으로 가축 분뇨 냄새를 줄일 수 있을까?", "author": "조의준"}
+{"query_id": "HT07_keywords", "intent_id": "HT07", "split": "test", "input_type": "keywords", "text": "누워서 사용하는 손가락 재활기구", "author": "조의준"}
+{"query_id": "HT07_sentence", "intent_id": "HT07", "split": "test", "input_type": "sentence", "text": "누워서도 손가락 재활운동을 할 수 있는 기구를 찾고 있어.", "author": "조의준"}
+{"query_id": "HT08_keywords", "intent_id": "HT08", "split": "test", "input_type": "keywords", "text": "바닥용 고강도 미끄럼 방지 에폭시", "author": "조의준"}
+{"query_id": "HT08_sentence", "intent_id": "HT08", "split": "test", "input_type": "sentence", "text": "강도가 높으면서 미끄럼 방지도 되는 바닥용 에폭시 도료가 있을까?", "author": "조의준"}
+{"query_id": "HT09_keywords", "intent_id": "HT09", "split": "test", "input_type": "keywords", "text": "좁은 공간 검사 보수 로봇팔", "author": "조의준"}
+{"query_id": "HT09_sentence", "intent_id": "HT09", "split": "test", "input_type": "sentence", "text": "좁은 공간에서 검사나 보수 작업을 할 수 있는 로봇팔을 찾고 있어.", "author": "조의준"}
+{"query_id": "HT10_keywords", "intent_id": "HT10", "split": "test", "input_type": "keywords", "text": "액화가스 저장탱크 증발가스 감소", "author": "조의준"}
+{"query_id": "HT10_sentence", "intent_id": "HT10", "split": "test", "input_type": "sentence", "text": "액화가스 저장탱크에서 발생하는 증발가스를 줄이는 방법이 궁금해.", "author": "조의준"}
 {"query_id": "HT11_keywords", "intent_id": "HT11", "split": "test", "input_type": "keywords", "text": "지진 건물 붕괴 위험 감지 알림", "author": "조의준"}
 {"query_id": "HT11_sentence", "intent_id": "HT11", "split": "test", "input_type": "sentence", "text": "지진 발생 시 건물이 무너질 위험이 있는지 감지해서 알려주는 기술을 찾아줘.", "author": "조의준"}
 {"query_id": "HT12_keywords", "intent_id": "HT12", "split": "test", "input_type": "keywords", "text": "내연기관 배기가스 히터 후처리 장치 연결 구조", "author": "조의준"}

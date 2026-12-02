@@ -44,10 +44,10 @@ def write_json(path, data):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--queries', default='data/queries/test.jsonl')
+    parser.add_argument('--queries', default='data/queries/test_v1.jsonl')
     parser.add_argument('--corpus', default='data/patent_search_validation_v01/patents.jsonl')
     parser.add_argument('--candidates', default='runs/final_test_20261201/bm25_top10.json')
-    parser.add_argument('--candidate-queries', default='data/queries/test.jsonl')
+    parser.add_argument('--candidate-queries', default='data/queries/test_v1.jsonl')
     parser.add_argument('--output', required=True)
     parser.add_argument('--frozen', default='runs/final_test_20261201/frozen_config.json')
     parser.add_argument('--provider', required=True)

@@ -23,13 +23,12 @@
     "citation_errors_separate": true,
     "judgments": {
       "path": "data/qrels/test_v2.csv",
-      "sha256": "7c7d3f16d18e84c18a7d565b038b24191136ffc22d297d0b90257f1c90bdb57b",
+      "sha256": "e788ab8856ab981e209eab9c3ef75853bec8d6d9e129f138e54e4270abdd736e",
       "label_origin": "AI:Codex",
       "human_reviewed": false,
-      "encoding": "cp949",
+      "encoding": "utf-8",
       "reviewer_values": {
-        "조의준": 422,
-        "조아영": 422
+        "AI:Codex": 844
       },
       "model_input": false,
       "grade_counts": {

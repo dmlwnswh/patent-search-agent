@@ -1,7 +1,7 @@
 # v2 공개 실험 자료
 
 사용자가 수정한 50개 의도의 키워드·문장 질문 100개로 평가한 주 실험 자료입니다.
-기존 v1 자료인 상위 `results/` 파일과 `data/queries/test.jsonl`, `data/qrels/test.csv`는 유지합니다.
+v1 결과는 `results/v1/`, 질문·판정은 `data/queries/test_v1.jsonl`, `data/qrels/test_v1.csv`에서 확인합니다.
 v2 채택은 두 버전의 결과를 확인한 뒤 결정했습니다. 두 버전은 질문과 판정 풀이 달라
 점수 차이를 모델 자체의 성능 변화로 해석할 수 없습니다.
 
@@ -9,30 +9,29 @@ v2 채택은 두 버전의 결과를 확인한 뒤 결정했습니다. 두 버�
 
 | 파일 | 내용 |
 |---|---|
-| `queries.jsonl` | 사용자 수정 질문 100개와 작성자 |
-| `evaluation_cases_50.csv` | 같은 질문을 의도별로 묶은 50행 보기 |
-| `qrels.csv` | AI:Codex 관련도 판정 844쌍, 등급 0·1·2 |
-| `test/baseline.json` | 실제 BM25 상위 10개 문서 ID와 순서 |
-| `test/batch_reranker.json` | 실제 재정렬 상위 최대 5개 문서와 실패 상태 |
+| [data/queries/test_v2.jsonl](../../data/queries/test_v2.jsonl) | 사용자 수정 질문 100개와 작성자 |
+| [data/cases/test_v2.csv](../../data/cases/test_v2.csv) | 같은 질문을 의도별로 묶은 50행 보기 |
+| [data/qrels/test_v2.csv](../../data/qrels/test_v2.csv) | AI:Codex 관련도 판정 844쌍, 등급 0·1·2 |
+| `baseline.json` | 실제 BM25 상위 10개 문서 ID와 순서 |
+| `batch_reranker.json` | 실제 재정렬 상위 최대 5개 문서와 실패 상태 |
 | `summary.json` | 전체·입력 유형별 점수와 검증 집계 |
 | `configuration.json` | 실행·평가 조건과 런타임 소스 해시 |
 | `dataset_summary.json` | 질문 작성·판정 출처와 등급 구성 |
-| `v1_v2_comparison.json` | 별도 판정 풀을 사용하는 버전별 비교 |
+| [v1_v2_comparison.json](../v1_v2_comparison.json) | 별도 판정 풀을 사용하는 버전별 비교 |
 | `manifest.json` | 공개 파일·원본 파일 해시와 제외 항목 |
-| `verify.py` | 저장 순위에서 점수를 재계산하고 파일 해시 검증 |
 
 ## 재검증
 
-저장소 루트에서 Python 3.11 이상으로 실행합니다. 표준 라이브러리만 사용하며,
+저장소 루트에서 Python 3.11 이상과 프로젝트 패키지 설치 후 실행합니다.
 원문 코퍼스·모델 연결·API 키는 필요하지 않습니다.
 
 ```powershell
-python results/v2/verify.py
+python -m patent_search.verify_results --version v2
 ```
 
 이 명령은 저장된 순위의 점수를 재현합니다. 검색이나 모델을 새로 실행하지 않으며,
 제외된 원문을 읽고 관련도·인용의 타당성을 재판정하는 기능은 아닙니다.
-기존 `patent-search-evaluate` 명령은 v1을 검증합니다.
+`patent-search-evaluate`는 개발·v1·v2를 모두 검증하며, `--version v1` 등으로 선택할 수 있습니다.
 
 ## 평가 기준과 결과
 
@@ -60,4 +59,4 @@ Recall@5와 nDCG@5는 의도별 두 질문의 BM25 상위 10개 합집합인 844
 관련도 등급과 문서 순위는 변경하지 않았습니다. 판정표는 모델 입력에 제공하지 않았습니다.
 
 원문 특허, 발췌·인용문, 모델 응답 전문, 도구 로그·세션, 인증 정보와 로컬 절대 경로는
-포함하지 않습니다. 이 폴더만 추가해도 기존 자료를 덮어쓰지 않고 v2를 함께 올릴 수 있습니다.
+포함하지 않습니다. 질문·판정·사례 목록은 `data/`에, 실행 결과는 이 폴더에 분리했습니다.

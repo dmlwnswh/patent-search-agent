@@ -1,0 +1,38 @@
+{
+  "methods": {
+    "baseline": {
+      "k1": 1.2,
+      "b": 0.75,
+      "tokenizer": "mixed",
+      "top_k": 10
+    },
+    "batch_reranker": {
+      "k1": 1.2,
+      "b": 0.75,
+      "tokenizer": "mixed",
+      "top_k": 5,
+      "candidate_top_k": 10,
+      "tool_budget": 4
+    },
+    "single_reader_budget4": {
+      "k1": 1.2,
+      "b": 0.75,
+      "tokenizer": "mixed",
+      "top_k": 10,
+      "tool_budget": 4
+    },
+    "single_reader_budget8": {
+      "k1": 1.2,
+      "b": 0.75,
+      "tokenizer": "mixed",
+      "top_k": 10,
+      "tool_budget": 8
+    }
+  },
+  "corpus_sha256": "b82a0c0f3751be88cc36ca5cc646971e6739dab6eda273a6692b4d45eb99d6d6",
+  "model": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "thinking": "low"
+  }
+}

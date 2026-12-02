@@ -1,35 +1,25 @@
-# 공개 평가 스냅샷
+# 실험 결과
 
-코퍼스 원문을 제외하고 저장된 순위의 점수를 재계산하는 자료이다. 연구 당시의 원본 결과는 로컬 `runs`에 보존하며 이 공개 사본으로 교체하지 않는다.
+질문·판정표·사례 목록은 `data/`, 저장 순위·설정·점수는 실험별 폴더에 분리.
 
-## 포함한 자료
+| 평가 | 질문 | 판정표 | 결과 |
+| --- | --- | --- | --- |
+| 개발 | [development.jsonl](../data/queries/development.jsonl) | [development.csv](../data/qrels/development.csv) | [development/summary.json](development/summary.json) |
+| v1 | [test_v1.jsonl](../data/queries/test_v1.jsonl) | [test_v1.csv](../data/qrels/test_v1.csv) | [v1/summary.json](v1/summary.json) |
+| v2 | [test_v2.jsonl](../data/queries/test_v2.jsonl) | [test_v2.csv](../data/qrels/test_v2.csv) | [v2/summary.json](v2/summary.json) |
 
-- `data/qrels/development.csv`: 개발 182쌍의 등급과 판정자 표기.
-- `data/qrels/test.csv`: 최종 830쌍의 등급과 판정자 표기. 기존 50쌍과 직접 원문을 읽고 판정한 추가 780쌍.
-- `development/`: BM25, 문서별 조회 에이전트 4회·8회, 배치 재정렬 에이전트 4회의 실제 저장 순위.
-- `test/`: BM25와 배치 재정렬 에이전트의 100질문 순위. 실패 질문도 빈 순위로 포함.
-- `summary.json`: 기준 점수와 실행·인용 검증 집계.
-- `configuration.json`: 모델·검색·평가 조건과 원래 런타임 소스 해시.
-- `dataset_summary.json`: 질문·판정의 구성과 작성 방식.
-- `manifest.json`: 공개 파일 해시 및 원래 자료의 상대 경로·해시.
-
-질문 파일은 `data/queries/`의 두 JSONL 파일이다. 코퍼스 기반으로 직접 작성한 질문이며 실제 사용자 모집 자료는 아니다. 초기 AI 질문 초안과 작성 참고 원문은 이 사본에 포함하지 않는다.
-
-## 제외한 자료와 변환
-
-특허 원문, 원문 인용, 판정 근거 문구, 원래 도구 호출 내용, 모델 대화·세션, 인증 정보는 포함하지 않는다. 판정표에서는 `intent_id`, `document_id`, `relevance`, `reviewer`만 남겼다. 등급은 수정하지 않았다.
-
-검색 결과에서는 문서 ID와 실제 순서를 유지하고 제목·발췌·검색 점수는 제외하였다. 모델·검색 설정, 실패 상태와 코퍼스 해시는 보존하였다. 질문 파일의 JSON 직렬화 차이는 질문 객체의 내용이 같은지 확인한 뒤 공개 질문 파일의 해시로 연결하고, 원래 해시는 `original_queries_sha256`에 별도로 남겼다. 추천 수를 채우거나 순서를 바꾸지 않았다.
-
-다음 명령은 공개 파일 해시와 여섯 조건의 점수를 확인한다. 원본 코퍼스나 모델 연결은 필요하지 않다.
+공통 파일: `baseline.json`, `batch_reranker.json`, `configuration.json`, `dataset_summary.json`, `summary.json`, `manifest.json`. 개발 실험에는 문서별 조회 4회·8회 순위도 포함.
 
 ```powershell
-$env:PYTHONPATH = "$PWD/src"
 python -m patent_search.verify_results
+python -m patent_search.verify_results --version v1
+python -m patent_search.verify_results --version v2
 ```
 
-원본 코퍼스를 제외했으므로 문서의 원문·코퍼스 포함 여부를 새로 검증하는 것은 아니다. 저장된 순위와 고정 판정표의 점수를 재현하는 범위이다. 모델 재실행과 검색 후보 생성에는 원본 코퍼스 및 수업 환경이 추가로 필요하다.
+프로젝트 패키지 설치 후 실행. 원문 코퍼스·모델 인증 없이 저장 순위를 재채점하며, 모델 재실행과는 구분.
 
-P@5는 항상 분모 5이고 관련도 1·2를 관련으로 센다. 풀 Recall/nDCG는 각 split의 고정 판정 풀에서 계산한다. 개발과 테스트의 풀을 합치거나 전역 코퍼스 성능으로 부르지 않는다.
+관련도 1·2를 관련 문서로 계산하고 P@5 분모는 항상 5. 실패는 빈 순위로 포함하며 인용 오류는 별도 집계. Recall·nDCG는 평가별 판정 풀 기준. [버전 비교](v1_v2_comparison.json)는 질문·판정 풀이 다른 결과이며, 모델 자체의 성능 변화로 해석 불가.
 
-파일 이름은 역할명으로 변경했으며 원래 실험 조건 ID는 `original_experiment_id`와 manifest 별칭 표에 보존한다. 원래 소스 해시는 당시 실행용 파일의 해시이며, 이름 정리 후의 코드 바이트 해시와 구분한다.
+현재 v1·v2 판정표 출처는 AI:Codex. v1의 판정자 표기 정정은 구조 정리 전에 있었던 변경이며, 등급과 순위는 변경 없음. 독립적인 사람 정답으로 보지 않음. v2 수정·선정 과정: [v2 자료](v2/README.md).
+
+각 manifest의 `artifacts_sha256`은 현재 경로 기준, `previous_artifacts_sha256`은 이동 전 공개 자료의 기록. 원문·인용·세션·인증 정보는 공개 자료에서 제외. 이동 전 작업 파일은 로컬 `tmp/layout_20261203_before/`에 별도 보관.

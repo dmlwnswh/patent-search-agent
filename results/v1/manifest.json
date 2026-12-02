@@ -1,6 +1,18 @@
 {
-  "scope": "public_evaluation_snapshot",
-  "source_sha256": {
+  "layout_version": "2",
+  "version": "v1",
+  "artifacts_sha256": {
+    "results/v1/baseline.json": "1679891bc0ef1e559ba6fb0b910fa8503238b2fd31ca77cc7e5dc439125ab7bb",
+    "results/v1/batch_reranker.json": "1b152d63c9b9895730995b8f44fecae1c43149e81cf39c2d97ba943b1de72d90",
+    "results/v1/configuration.json": "e0235e8c5433dcffbc3675d86513223b86d78295918bb6949f828d56d239d3cb",
+    "results/v1/dataset_summary.json": "46ecbf437c3eb867e77e5e2270ee9b760a2908c0e4ff21c8c5fd6ae6ea0bbd4a",
+    "results/v1/summary.json": "03e8e7acd8e1fe79feea28938e16d06cfe7504850fb9897e23c8043af9021370",
+    "data/queries/test_v1.jsonl": "c81948f5c2b6d77f7e2fe37c939fc25f6e660139837632d3e65221078e5ed302",
+    "data/qrels/test_v1.csv": "d95aa4a6bdab8f8cf93e6100d954503e2e0ecfa5b1af5411ce29addfad3ebb97",
+    "data/cases/test_v1.csv": "9a035ebed601c91f9b28e70ea4073db21e0bd2dafa367bdc768143c15834c7a9",
+    "results/v1_v2_comparison.json": "8b89c87cb82aa2473d2289f21655c710b7420b687153476ae88343368f540bbe"
+  },
+  "historical_source_sha256": {
     "runs/v05a_comparison_20261201/comparison.json": "50dd195fdb8c16dbd4426166e3275414136db68d1ee0bdd76ea461b790592297",
     "runs/final_test_20261201/evaluation/comparison.json": "efd76006bb4284f6ad13ce17de7af31bd118f316b27a71bd99aa9b80c3bd6c00",
     "runs/final_test_20261201/v05a_budget4/manifest.json": "6cdec1c086e1901e9d036f5ea5151aeacda22c69492c1cb540eac8c5609a85cb",
@@ -17,7 +29,8 @@
     "runs/final_test_20261201/v05a_budget4/results.json": "bd2814a419e22f27d83aa8f2e672a94d18ea2047f130130933eca196926d7214",
     "data\\patent_human_authoring_v01\\authoring_cases.jsonl": "ee2952d302e2ae9b89a64c2e1aab72e9124bc0a6c67563f53dd84d02e09366c7"
   },
-  "artifacts_sha256": {
+  "previous_manifest_sha256": "92f0dc02ad39fbcc0dbef072038be7247d922b2ae7f61618c553ffafd011c286",
+  "previous_artifacts_sha256": {
     "results/configuration.json": "e0235e8c5433dcffbc3675d86513223b86d78295918bb6949f828d56d239d3cb",
     "results/dataset_summary.json": "e2157cb980b8cd06b8c94751e87196d7746ef7889fed73bbefa7e0dbb2b06764",
     "results/development/baseline.json": "a7555754f7b2071be3fddbab1af41bda3a373d8de53a517a7f7e34c38624b624",
@@ -32,21 +45,25 @@
     "data/qrels/development.csv": "a1dc3f9825d299596e731903f7be5dffcf6fc95594970bab3e7d76eec74b9aeb",
     "data/qrels/test.csv": "dffd0f6e3cb994e01899ebfd4dcae1d024ca0cb9122f6eefdb645725c3963075"
   },
-  "omitted": [
-    "raw patent documents",
-    "source quotations and rationales",
-    "model conversations",
-    "raw tool logs and sessions",
-    "credentials and local absolute paths"
-  ],
-  "layout_version": "0.1.0",
-  "original_snapshot_version": "20261201_v1",
-  "method_aliases": {
-    "development/BM25": "development/baseline",
-    "development/v03_budget4": "development/single_reader_budget4",
-    "development/v03_budget8": "development/single_reader_budget8",
-    "development/v05a_budget4": "development/batch_reranker",
-    "test/BM25": "test/baseline",
-    "test/v05A": "test/batch_reranker"
+  "migration": {
+    "date": "2026-12-03",
+    "path_changes": {
+      "data/queries/test.jsonl": "data/queries/test_v1.jsonl",
+      "data/qrels/test.csv": "data/qrels/test_v1.csv",
+      "data/evaluation_cases_50.csv": "data/cases/test_v1.csv",
+      "results/v2/evaluation_cases_50.csv": "data/cases/test_v2.csv",
+      "results/v2/qrels.csv": "data/qrels/test_v2.csv",
+      "results/v2/queries.jsonl": "data/queries/test_v2.jsonl",
+      "results/test/baseline.json": "results/v1/baseline.json",
+      "results/test/batch_reranker.json": "results/v1/batch_reranker.json",
+      "results/v2/test/baseline.json": "results/v2/baseline.json",
+      "results/v2/test/batch_reranker.json": "results/v2/batch_reranker.json",
+      "results/v2/v1_v2_comparison.json": "results/v1_v2_comparison.json",
+      "results/configuration.json": "results/v1/configuration.json",
+      "results/dataset_summary.json": "results/v1/dataset_summary.json"
+    },
+    "grades_and_rankings_changed": false,
+    "v1_reviewer_change": "UIJUN to AI:Codex before restructuring; no grade changes",
+    "original_files": "Git history and ignored tmp/layout_20261203_before"
   }
 }

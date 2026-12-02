@@ -1,17 +1,11 @@
 {
   "version": "v2",
-  "selected_role": "primary_experiment",
   "queries": 100,
   "intents": 50,
   "judged_pairs": 844,
-  "grade_counts": {
-    "2": 100,
-    "1": 347,
-    "0": 397
-  },
   "methods": {
     "baseline": {
-      "run": "test/baseline.json",
+      "run": "baseline.json",
       "groups": {
         "overall": {
           "queries": 100,
@@ -46,7 +40,7 @@
       }
     },
     "batch_reranker": {
-      "run": "test/batch_reranker.json",
+      "run": "batch_reranker.json",
       "groups": {
         "overall": {
           "queries": 100,
@@ -81,13 +75,11 @@
       }
     }
   },
-  "primary": "macro Precision@5; grades > 0 relevant; fixed denominator 5; all 100 questions, failures empty",
-  "secondary": "DCG@5; Recall@5 and nDCG@5 within the same 844-pair intent pool only",
-  "gain": "2^grade-1",
   "global_recall": null,
   "global_ndcg": null,
-  "judgment_origin": "AI:Codex",
-  "human_reviewed": false,
+  "primary": "macro Precision@5; denominator 5; failures empty",
+  "scope": "fixed intent pool for this experiment only",
+  "gain": "2^grade-1",
   "validation_counts": {
     "valid": 95,
     "execution_failure": 1,
@@ -97,12 +89,5 @@
     "pass": 92,
     "not_evaluated": 5,
     "fail": 3
-  },
-  "failed_queries": [
-    "HT02_keywords",
-    "HT16_keywords",
-    "HT17_keywords",
-    "HT27_keywords",
-    "HT35_keywords"
-  ]
+  }
 }

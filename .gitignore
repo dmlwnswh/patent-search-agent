@@ -15,21 +15,15 @@
 !/docs/
 !/results/
 !/data/
-!/reports/
 
 # Publish authored queries, not source patents, source excerpts, or editing backups.
 /data/*
 !/data/queries/
 !/data/qrels/
-!/data/evaluation_cases_50.csv
+!/data/cases/
 
-# v2 working judgments stay local; publish the provenance-normalized results/v2/qrels.csv.
-/data/qrels/test_v2.csv
+# Working forms stay local; canonical judgments are data/qrels/test_v2.csv.
 /data/qrels/test_v2_prepared.csv
-
-# Publish the current report; render files and old drafts stay local.
-/reports/*
-!/reports/project_report.docx
 
 # Publish the five submission documents; originals are backed up under ignored tmp/.
 /docs/*

@@ -1,0 +1,10 @@
+{
+  "queries": 20,
+  "intents": 10,
+  "judged_pairs": 182,
+  "authoring": "User-edited source-grounded Markdown; early AI draft benchmark is separate.",
+  "independent_review": false,
+  "query_author_counts": {
+    "UIJUN": 20
+  }
+}

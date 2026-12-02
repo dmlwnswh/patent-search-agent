@@ -1,11 +1,12 @@
-"""Reproduce published P@5/pooled Recall/nDCG from saved ranks without the raw corpus."""
+"""Verify saved development/v1/v2 ranks on their own judgment pools."""
+import argparse
 import csv
 import hashlib
 import json
 import math
+from collections import Counter
 from pathlib import Path
-
-from patent_search.metrics import metrics
+from patent_search.metrics import evaluate
 from patent_search.evaluation import assess
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -19,45 +20,69 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def main():
-    folder = ROOT / 'results'
+def verify(version, root=ROOT):
+    if version not in ('development', 'v1', 'v2'):
+        raise ValueError('Unknown evaluation version')
+    root = Path(root).resolve()
+    folder = root / 'results' / version
     manifest = read(folder / 'manifest.json')
     for relative, expected in manifest['artifacts_sha256'].items():
-        if digest(ROOT / relative) != expected:
+        path = (root / relative).resolve()
+        if not path.is_relative_to(root) or digest(path) != expected:
             raise ValueError('Published snapshot changed: ' + relative)
     reference = read(folder / 'summary.json')
+    split = 'development' if version == 'development' else 'test_' + version
+    query_path = root / 'data/queries' / (split + '.jsonl')
+    queries = [json.loads(s) for s in query_path.read_text(encoding='utf-8-sig').splitlines() if s.strip()]
+    with (root / 'data/qrels' / (split + '.csv')).open(encoding='utf-8-sig', newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    grades = {}
+    for r in rows:
+        key = r['intent_id'], r['document_id']
+        if key in grades or r['relevance'] not in ('0', '1', '2'):
+            raise ValueError('Duplicate or invalid judgments')
+        grades[key] = int(r['relevance'])
+    if len(grades) != reference['judged_pairs'] or len(queries) != reference['queries']:
+        raise ValueError('Judgment/query count mismatch')
+    intent_grades = {it: {d: g for (i, d), g in grades.items() if i == it}
+                     for it in {q['intent_id'] for q in queries}}
+    ids = {doc for _, doc in grades}
     output = {}
-    for split, methods in reference['methods'].items():
-        query_path = ROOT / f'data/queries/{split}.jsonl'
-        queries = [json.loads(s) for s in query_path.read_text(encoding='utf-8-sig').splitlines() if s.strip()]
-        with (ROOT / 'data/qrels' / (split + '.csv')).open(encoding='utf-8', newline='') as stream:
-            rows = list(csv.DictReader(stream))
-        grades = {(r['intent_id'], r['document_id']): int(r['relevance']) for r in rows}
-        assert len(grades) == len(rows) == reference['judged_pairs'][split]
-        ids = {doc for _, doc in grades}
-        output[split] = {}
-        for name, details in methods.items():
-            run = read(folder / details['run'])
-            if run['queries_sha256'] != digest(query_path):
-                raise ValueError('Query snapshot changed')
-            topk = assess(run, queries, grades, ids, k=5)
-            if topk['status'] != 'scored':
-                raise ValueError('Missing top5 judgments')
-            by_id = {r['query_id']: r for r in run['results']}
-            scores = []
-            for q in queries:
-                result = by_id[q['query_id']]
-                ranked = [h['document_id'] for h in result['hits'][:5]]
-                scoped = {doc: g for (it, doc), g in grades.items() if it == q['intent_id']}
-                scores.append(metrics(ranked, scoped, 5))
-            macro = {key: sum(r[key] for r in scores) / len(scores)
-                     for key in ('precision@5', 'recall@5', 'ndcg@5')}
-            for key, expected in details['expected_metrics'].items():
-                if not math.isclose(macro[key], expected, abs_tol=1e-12):
-                    raise ValueError(f'Score mismatch: {split}/{name}/{key}')
-            assert math.isclose(macro['precision@5'], topk['groups']['overall']['precision@5'], abs_tol=1e-12)
-            output[split][name] = macro
-    print(json.dumps(dict(status='verified', scope=reference['scope'], metrics=output), indent=2))
+    for name, details in reference['methods'].items():
+        path = (folder / details['run']).resolve()
+        if not path.is_relative_to(folder.resolve()):
+            raise ValueError('Run outside experiment directory')
+        run = read(path)
+        if run['queries_sha256'] != digest(query_path):
+            raise ValueError('Query snapshot changed')
+        topk = assess(run, queries, grades, ids, k=5)
+        if topk['status'] != 'scored':
+            raise ValueError('Missing top5 judgments')
+        pooled = evaluate(run, queries, intent_grades, cutoffs=(5,))
+        groups = {}
+        for group, values in pooled['groups'].items():
+            groups[group] = {key: values[key] for key in ('precision@5', 'recall@5', 'ndcg@5')}
+            groups[group]['dcg@5'] = topk['groups'][group]['dcg@5']
+            for key, value in groups[group].items():
+                expected = details['groups'][group][key]
+                if not (value is None and expected is None) and not (value is not None and expected is not None and math.isclose(value, expected, abs_tol=1e-12)):
+                    raise ValueError(f'Score mismatch: {version}/{name}/{group}/{key}')
+        if name == 'batch_reranker' and version in ('v1', 'v2'):
+            if dict(Counter(r['validation_status'] for r in run['results'])) != reference['validation_counts']:
+                raise ValueError('Execution count mismatch')
+            if version == 'v2' and dict(Counter(r['citation_status'] for r in run['results'])) != reference['citation_validation_counts']:
+                raise ValueError('Citation count mismatch')
+        output[name] = groups
+    return dict(status='verified', version=version, queries=len(queries), judged_pairs=len(grades),
+                metrics={name: groups['overall'] for name, groups in output.items()})
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--version', choices=('all', 'development', 'v1', 'v2'), default='all')
+    args = parser.parse_args(argv)
+    versions = ('development', 'v1', 'v2') if args.version == 'all' else (args.version,)
+    print(json.dumps(dict(status='verified', evaluations={v: verify(v) for v in versions}), ensure_ascii=False, indent=2))
 
 
 if __name__ == '__main__':

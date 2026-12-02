@@ -1,0 +1,153 @@
+{
+  "version": "development",
+  "queries": 20,
+  "intents": 10,
+  "judged_pairs": 182,
+  "methods": {
+    "baseline": {
+      "run": "baseline.json",
+      "groups": {
+        "overall": {
+          "queries": 20,
+          "precision@5": 0.62,
+          "precision@5_defined_queries": 20,
+          "recall@5": 0.540782967032967,
+          "recall@5_defined_queries": 20,
+          "ndcg@5": 0.8123779210339427,
+          "ndcg@5_defined_queries": 20,
+          "dcg@5": 4.13551850999376
+        },
+        "keywords": {
+          "queries": 10,
+          "precision@5": 0.7,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.5916758241758242,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.8829520031014342,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 4.693663846091066
+        },
+        "sentence": {
+          "queries": 10,
+          "precision@5": 0.54,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.48989010989010995,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.7418038389664512,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 3.577373173896455
+        }
+      }
+    },
+    "single_reader_budget4": {
+      "run": "single_reader_budget4.json",
+      "groups": {
+        "overall": {
+          "queries": 20,
+          "precision@5": 0.24,
+          "precision@5_defined_queries": 20,
+          "recall@5": 0.21770604395604395,
+          "recall@5_defined_queries": 20,
+          "ndcg@5": 0.6204910384386878,
+          "ndcg@5_defined_queries": 20,
+          "dcg@5": 3.2404648767857287
+        },
+        "keywords": {
+          "queries": 10,
+          "precision@5": 0.22000000000000003,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.20645604395604397,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.5748045789770031,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 2.952371901428583
+        },
+        "sentence": {
+          "queries": 10,
+          "precision@5": 0.26,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.22895604395604394,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.6661774979003724,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 3.5285578521428747
+        }
+      }
+    },
+    "single_reader_budget8": {
+      "run": "single_reader_budget8.json",
+      "groups": {
+        "overall": {
+          "queries": 20,
+          "precision@5": 0.31,
+          "precision@5_defined_queries": 20,
+          "recall@5": 0.26395604395604394,
+          "recall@5_defined_queries": 20,
+          "ndcg@5": 0.683789017339744,
+          "ndcg@5_defined_queries": 20,
+          "dcg@5": 3.612798798889602
+        },
+        "keywords": {
+          "queries": 10,
+          "precision@5": 0.34,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.27895604395604395,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.7163885374424024,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 3.8339467702791836
+        },
+        "sentence": {
+          "queries": 10,
+          "precision@5": 0.28,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.24895604395604395,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.6511894972370855,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 3.3916508275000203
+        }
+      }
+    },
+    "batch_reranker": {
+      "run": "batch_reranker.json",
+      "groups": {
+        "overall": {
+          "queries": 20,
+          "precision@5": 0.6900000000000001,
+          "precision@5_defined_queries": 20,
+          "recall@5": 0.5697115384615385,
+          "recall@5_defined_queries": 20,
+          "ndcg@5": 0.8892438273601639,
+          "ndcg@5_defined_queries": 20,
+          "dcg@5": 4.6966551615901135
+        },
+        "keywords": {
+          "queries": 10,
+          "precision@5": 0.76,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.6327472527472527,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.9431588108561643,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 5.067893473044565
+        },
+        "sentence": {
+          "queries": 10,
+          "precision@5": 0.62,
+          "precision@5_defined_queries": 10,
+          "recall@5": 0.5066758241758242,
+          "recall@5_defined_queries": 10,
+          "ndcg@5": 0.8353288438641636,
+          "ndcg@5_defined_queries": 10,
+          "dcg@5": 4.325416850135662
+        }
+      }
+    }
+  },
+  "global_recall": null,
+  "global_ndcg": null,
+  "primary": "macro Precision@5; denominator 5; failures empty",
+  "scope": "fixed intent pool for this experiment only",
+  "gain": "2^grade-1"
+}

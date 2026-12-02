@@ -6,7 +6,7 @@
 
 개발은 10의도·20질문, 테스트는 50의도·100질문이다. 같은 의도의 단어형·문장형은 같은 split에 두고 공통 판정을 적용했다. 기존 실행 질문을 테스트로 옮기지 않았다. 원천 데이터의 Training/Validation 구분과 검색 질문의 개발/테스트 구분은 다르다.
 
-작성자는 질문 쌍 27개의 범위 차이를 확인·수정했고, 예비 검토에서 지적된 두 질문의 의미 차이도 검토해 조건을 조정했다. 최종 질문은 [data/queries](../data/queries/test.jsonl), 판정은 [data/qrels](../data/qrels/test.csv), 작성 정보는 [dataset_summary.json](../results/dataset_summary.json)에 있다. [50개 의도 HTML](evaluation_cases_50.html)과 [CSV](../data/evaluation_cases_50.csv)는 같은 데이터를 묶은 열람용 자료다.
+작성자는 질문 쌍 27개의 범위 차이를 확인·수정했고, 예비 검토에서 지적된 두 질문의 의미 차이도 검토해 조건을 조정했다. 최종 질문은 [data/queries](../data/queries/test_v1.jsonl), 판정은 [data/qrels](../data/qrels/test_v1.csv), 작성 정보는 [dataset_summary.json](../results/v1/dataset_summary.json)에 있다. [50개 의도 HTML](evaluation_cases_50.html)과 [CSV](../data/cases/test_v1.csv)는 같은 데이터를 묶은 열람용 자료다.
 
 개발과 테스트는 분리했지만 의미·특허 패밀리 중복을 충분히 검토하지 못했다. 질문이 원천 특허에 기반하므로 실제 사용자 질문보다 검색이 쉬울 수 있다. 같은 의도의 두 표현을 독립 관측으로 보지 않는다.
 
@@ -19,7 +19,7 @@
 | 0 | 핵심 조건과 무관함. 같은 기술 분류라는 이유만으로 관련으로 보지 않음 |
 | 빈칸 | 미판정. 0점과 구분 |
 
-CSV는 `intent_id,document_id,relevance,reviewer`를 저장한다. 원문 근거·위치는 로컬에 보관하고 공개 CSV에는 발췌를 포함하지 않았다. 사람이 원문을 읽어 판정했으며 모델 추정 관련도나 검색 점수를 정답으로 복사하지 않았다. 판정은 한 명이 수행했으므로 독립 합의 정답이라고 부르지 않는다.
+CSV는 `intent_id,document_id,relevance,reviewer`를 저장한다. 원문 근거·위치는 로컬에 보관하고 공개 CSV에는 발췌를 포함하지 않았다. 현재 v1 공개 판정표의 출처는 AI:Codex로 정정했다. 기존 등급은 그대로이며 독립적인 사람 검토 정답으로 보지 않는다.
 
 개발 공통 판정 풀은 182쌍이다. 기존 사람 판정 232쌍 중 개발 182쌍과 테스트 참고 50쌍을 분리했다. 개발 추가 판정 8쌍(2점 7건·0점 1건)을 포함하며 근거 문구는 원문과 대조했다.
 
@@ -31,7 +31,7 @@ BM25 상위 5개와 같은 BM25 상위 10개를 원문 검토해 최대 5개 추
 
 문서별 조회 4회·8회, 배치 4회를 개발에서 비교한 뒤 최종 테스트 전에 모델·지침·도구·검증기·후보 수·호출 예산을 고정했다. 당시 선택 규칙은 P@5, 동률이면 DCG@5, 평균 호출 수가 적은 조건, 열거 순서였다. 문서별 조회는 검색 후 문서마다 호출을 써야 하므로 4회 예산의 출력량 제약을 포함한 비교다. 배치·출력 계약도 함께 변경해 순위 능력만 분리한 실험은 아니다.
 
-최종 모델은 OpenAI gpt-6-luna(thinking low), 후보 10개, 추천 최대 5개, 실패 호출을 포함한 예산 4회다. 질문당 600초·도구당 300초로 제한하고 테스트 100질문을 각 1회 실행했다. 실패 질문만 재실행하거나 좋은 답변으로 교체하지 않았다. 해시·세부 조건은 [configuration.json](../results/configuration.json)에 보존했다.
+최종 모델은 OpenAI gpt-6-luna(thinking low), 후보 10개, 추천 최대 5개, 실패 호출을 포함한 예산 4회다. 질문당 600초·도구당 300초로 제한하고 테스트 100질문을 각 1회 실행했다. 실패 질문만 재실행하거나 좋은 답변으로 교체하지 않았다. 해시·세부 조건은 [configuration.json](../results/v1/configuration.json)에 보존했다.
 
 ## 평가 지표
 
@@ -51,10 +51,22 @@ BM25 상위 5개와 같은 BM25 상위 10개를 원문 검토해 최대 5개 추
 
 ## 재채점과 재현 범위
 
-`python -m patent_search.verify_results`는 공개한 질문·판정·순위의 SHA-256을 확인하고 개발 4조건·테스트 2조건의 점수를 다시 계산한다. 기준 해시는 [manifest.json](../results/manifest.json), 점수는 [summary.json](../results/summary.json)에 있다. 문서 정리 때문에 기존 해시를 다시 쓰지 않는다.
+`python -m patent_search.verify_results`는 공개한 질문·판정·순위의 SHA-256을 확인하고 개발 4조건·v1 2조건·v2 2조건의 점수를 다시 계산한다. 기준 해시는 [manifest.json](../results/v1/manifest.json), 점수는 [summary.json](../results/v1/summary.json)에 있다. 이동 전 해시는 이전 artifact 기록에 보존한다.
 
 공개 자료만으로 저장 결과를 재채점할 수 있다. 전체 검색 실험은 원본 특허·모델 인증·실행 환경·보관된 고정 설정과 로그가 필요하다. 실행·인용 검증의 세부 로그와 판정 근거는 로컬에 보존하며 공개 저장소에는 포함하지 않는다.
 
 - 구현: [evaluation.py](../src/patent_search/evaluation.py), [metrics.py](../src/patent_search/metrics.py)
 - [Stanford IR 교재 — 검색 평가](https://nlp.stanford.edu/IR-book/html/htmledition/evaluation-of-ranked-retrieval-results-1.html)
 - [Stanford IR 교재 — pooling](https://nlp.stanford.edu/IR-book/html/htmledition/assessing-relevance-1.html)
+
+## 현재 공개 자료 경로
+
+질문은 `data/queries/`, 판정표는 `data/qrels/`, 의도별 목록은 `data/cases/`에 둔다. 개발·v1·v2의 순위·설정·점수는 `results/development/`, `results/v1/`, `results/v2/`로 구분한다. 아래 명령은 세 평가를 각각의 판정 풀에서 재채점한다.
+
+```powershell
+python -m patent_search.verify_results
+python -m patent_search.verify_results --version v1
+python -m patent_search.verify_results --version v2
+```
+
+v2의 관련도는 Codex 판정이며 사람 검토 미완료. 질문 수정·선정 시점은 [v2 자료](../results/v2/README.md) 참고. 파일 이동 전 해시는 각 manifest의 `previous_artifacts_sha256`에 보존하고, 현재 경로의 해시와 구분한다.
