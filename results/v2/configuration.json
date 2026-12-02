@@ -1,0 +1,74 @@
+{
+  "execution": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "thinking": "low",
+    "tool_budget": 4,
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "mixed",
+    "timeout": 600,
+    "tool_timeout": 300
+  },
+  "evaluation": {
+    "primary": "macro Precision@5; fixed denominator5; failures empty",
+    "secondary": "DCG@5; pooled Recall@5/nDCG@5 on identical fully judged intent pools",
+    "gain": "2^grade-1",
+    "pool": "union of v2 BM25 top10 over paired questions per intent; 844 pairs",
+    "unjudged": "missing; never grade0",
+    "queries": 100,
+    "intents": 50,
+    "no_test_tuning": true,
+    "no_selective_retry": true,
+    "citation_errors_separate": true,
+    "judgments": {
+      "path": "data/qrels/test_v2.csv",
+      "sha256": "7c7d3f16d18e84c18a7d565b038b24191136ffc22d297d0b90257f1c90bdb57b",
+      "label_origin": "AI:Codex",
+      "human_reviewed": false,
+      "encoding": "cp949",
+      "reviewer_values": {
+        "조의준": 422,
+        "조아영": 422
+      },
+      "model_input": false,
+      "grade_counts": {
+        "2": 100,
+        "1": 347,
+        "0": 397
+      }
+    },
+    "comparison_scope": "new v2 run; original v1 results are retained separately"
+  },
+  "corpus_sha256": "b82a0c0f3751be88cc36ca5cc646971e6739dab6eda273a6692b4d45eb99d6d6",
+  "corpus_documents": 49787,
+  "runtime_code_sha256": {
+    "experiments/patent_search/v03/patent_tools.py": "b164308c4e9ee63f211f4e5ced37b2a7f6e5eb3f0840bb9767468948774ac876",
+    "experiments/patent_search/v03/run_batch.py": "918376094b28d0e755692975da79fd5f1b3e07240abd599ba5d42e92ad71ca2a",
+    "experiments/patent_search/v03/validate_output.py": "44cbfe75c56fc231f493b2987b91bde7041af30aa0b77df30bb18d36b87049a1",
+    "experiments/patent_search/v03/core.mjs": "c993e7d1f8d9816d043e298c4f56a593e1ff90ec257564277c57d13dff28ad79",
+    "experiments/patent_search/v03/pi-patent-v03.mjs": "3e3582e8ccb3fb7956af40c5275cbc647a46bcb427a51e2f5d24dad42dbabd08",
+    "experiments/patent_search/v03/test_harness.mjs": "4079e85537894975c4ae1ca0b55a4e2e45f2a258d8965d7a2036c599e464586a",
+    "experiments/patent_search/v04/patent_tools.py": "a4289e49378620c27190bdd7b7788e7b27716274afc459b414d385e0479dbc14",
+    "experiments/patent_search/v04/run_batch.py": "792c90e3902f8f02ae936373dc7df8ee2aa9edc5fc3bb4a0593088d776c79c35",
+    "experiments/patent_search/v04/spans.py": "384f7093c7b61752c144742b668b2ecb46a2a6d2cff7a16fe163f6b2fc4dc714",
+    "experiments/patent_search/v04/validate_output.py": "55ddb9db389b95858eca7c15ca61ccada8fb5444c591b004009022970dc2b42a",
+    "experiments/patent_search/v04/core.mjs": "69eea61d7efdab8720795986e30d642b889da29ff7db8d3a38943a1654eac2ec",
+    "experiments/patent_search/v04/pi-patent-v04.mjs": "94f839337aed0e0c77e93fcb8d07d8fbaca3698ecd5cd180e9dbecb74c403b4c",
+    "experiments/patent_search/v04/test_harness.mjs": "d11e3caec07f128c4b4ce07d9832be49411848163ba2aeca8f7d4bc7e0d46d95",
+    "experiments/patent_search/v05a/candidates.py": "879e438320c40f31e1f0e860c2c96e885563c5f8ffe3b9c870fd1b652ee27c6b",
+    "experiments/patent_search/v05a/patent_tools.py": "6d50595e1e634c8f41587a8f66aa3ae0f50134282946eedc9feaf0fa57500388",
+    "experiments/patent_search/v05a/run_batch.py": "78315c3ba56debb2f1f304fcc443c3487b0262d671904e74af11d60c5037180b",
+    "experiments/patent_search/v05a/validate_output.py": "e07996e7df33431b9b30fe1cbfa85eb02d51e5b20a04d1e21eae87228ea9dee3",
+    "experiments/patent_search/v05a/core.mjs": "d6a0e989fb2c8181177db09605b7c0110cc047ca290449d21692c5f6bfcc147e",
+    "experiments/patent_search/v05a/pi-patent-v05a.mjs": "8c2ac5e1e56300d51a467e1fef722c88c5a4400d1f3b1aa89604452ca49b2754",
+    "experiments/patent_search/v05a/test_harness.mjs": "71f7dfb05772b2a9aad6e0ae984519495bb6aea8be976f90a7bfdcebe05a69a3",
+    "experiments/patent_search/search.py": "a588cd549d62bfebe579a2574fa3301b151e80a3ba91a5cbc7a957ec4dd3607a",
+    "experiments/patent_search/pi_tools.py": "979303027041c0688b90dafa3d20b3558ecaeaf5790365170335912d097221f6",
+    "experiments/patent_search/search_settings.py": "ac7a346f796579a19c3ed9b4deb5e1fb94b81f7a886425aaf87c600e6788bd28",
+    "experiments/patent_search/final_test/protocol.py": "02b925ffc074cc38e2f106185701fb1c446dd41ef5d5f5ecc650084ee552b65b",
+    "experiments/patent_search/final_test/run_batch.py": "f6793e656467d757e0b92489f5038c6042d7b5662c57ace50cc0e576a061f7c0"
+  },
+  "configuration_source": "unchanged v1 model and runtime; v2 questions/candidates/output",
+  "selection_timing": "v2 selected as primary after reviewing both versions results"
+}

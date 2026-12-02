@@ -1,0 +1,100 @@
+{"query_id": "HT01_keywords", "intent_id": "HT01", "split": "test", "input_type": "keywords", "text": "해양구조물 해수 청수 자동 공급 전환", "author": "조의준"}
+{"query_id": "HT01_sentence", "intent_id": "HT01", "split": "test", "input_type": "sentence", "text": "해양구조물에서 바닷물과 담수의 공급을 자동으로 전환할 수 있을까?", "author": "조의준"}
+{"query_id": "HT02_keywords", "intent_id": "HT02", "split": "test", "input_type": "keywords", "text": "OLED 전극 연결부 신뢰성 개선", "author": "조의준"}
+{"query_id": "HT02_sentence", "intent_id": "HT02", "split": "test", "input_type": "sentence", "text": "OLED 전극 연결부의 신뢰성을 높이는 구조를 찾고 싶어.", "author": "조의준"}
+{"query_id": "HT03_keywords", "intent_id": "HT03", "split": "test", "input_type": "keywords", "text": "광산 갱도 깊이 지반침하 예측", "author": "조의준"}
+{"query_id": "HT03_sentence", "intent_id": "HT03", "split": "test", "input_type": "sentence", "text": "광산의 갱도 깊이를 이용해서 지반침하 위험을 예측할 수 있나?", "author": "조의준"}
+{"query_id": "HT04_keywords", "intent_id": "HT04", "split": "test", "input_type": "keywords", "text": "국방 영상 추적 기술", "author": "조의준"}
+{"query_id": "HT04_sentence", "intent_id": "HT04", "split": "test", "input_type": "sentence", "text": "국방 분야에서 사용되는 영상 추적 기술에 대해 알고 싶어.", "author": "조의준"}
+{"query_id": "HT05_keywords", "intent_id": "HT05", "split": "test", "input_type": "keywords", "text": "비정형 건축 패널 3D 프린팅 시간 단축", "author": "조의준"}
+{"query_id": "HT05_sentence", "intent_id": "HT05", "split": "test", "input_type": "sentence", "text": "3D 프린터로 비정형 건축 패널을 빠르게 생산하는 방법", "author": "조의준"}
+{"query_id": "HT06_keywords", "intent_id": "HT06", "split": "test", "input_type": "keywords", "text": "가축 깔짚 분뇨 악취 감소", "author": "조의준"}
+{"query_id": "HT06_sentence", "intent_id": "HT06", "split": "test", "input_type": "sentence", "text": "축사 바닥에 사용하는 깔짚으로 가축 분뇨 냄새를 줄일 수 있을까?", "author": "조의준"}
+{"query_id": "HT07_keywords", "intent_id": "HT07", "split": "test", "input_type": "keywords", "text": "누워서 사용하는 손가락 재활기구", "author": "조의준"}
+{"query_id": "HT07_sentence", "intent_id": "HT07", "split": "test", "input_type": "sentence", "text": "누워서도 손가락 재활운동을 할 수 있는 기구를 찾고 있어.", "author": "조의준"}
+{"query_id": "HT08_keywords", "intent_id": "HT08", "split": "test", "input_type": "keywords", "text": "바닥용 고강도 미끄럼 방지 에폭시", "author": "조의준"}
+{"query_id": "HT08_sentence", "intent_id": "HT08", "split": "test", "input_type": "sentence", "text": "강도가 높으면서 미끄럼 방지도 되는 바닥용 에폭시 도료가 있을까?", "author": "조의준"}
+{"query_id": "HT09_keywords", "intent_id": "HT09", "split": "test", "input_type": "keywords", "text": "좁은 공간 검사 보수 로봇팔", "author": "조의준"}
+{"query_id": "HT09_sentence", "intent_id": "HT09", "split": "test", "input_type": "sentence", "text": "좁은 공간에서 검사나 보수 작업을 할 수 있는 로봇팔을 찾고 있어.", "author": "조의준"}
+{"query_id": "HT10_keywords", "intent_id": "HT10", "split": "test", "input_type": "keywords", "text": "액화가스 저장탱크 증발가스 감소", "author": "조의준"}
+{"query_id": "HT10_sentence", "intent_id": "HT10", "split": "test", "input_type": "sentence", "text": "액화가스 저장탱크에서 발생하는 증발가스를 줄이는 방법이 궁금해.", "author": "조의준"}
+{"query_id": "HT11_keywords", "intent_id": "HT11", "split": "test", "input_type": "keywords", "text": "지진 건물 붕괴 위험 감지 알림", "author": "조의준"}
+{"query_id": "HT11_sentence", "intent_id": "HT11", "split": "test", "input_type": "sentence", "text": "지진 발생 시 건물이 무너질 위험이 있는지 감지해서 알려주는 기술을 찾아줘.", "author": "조의준"}
+{"query_id": "HT12_keywords", "intent_id": "HT12", "split": "test", "input_type": "keywords", "text": "내연기관 배기가스 히터 후처리 장치 연결 구조", "author": "조의준"}
+{"query_id": "HT12_sentence", "intent_id": "HT12", "split": "test", "input_type": "sentence", "text": "내연기관 배기가스를 가열하는 히터와 배기가스 후처리 장치는 어떤 구조로 연결하는지 관련 특허가 궁금합니다.", "author": "조의준"}
+{"query_id": "HT13_keywords", "intent_id": "HT13", "split": "test", "input_type": "keywords", "text": "VR 외사시 재활 눈 운동 게임", "author": "조의준"}
+{"query_id": "HT13_sentence", "intent_id": "HT13", "split": "test", "input_type": "sentence", "text": "VR 게임을 활용해서 외사시 환자의 눈 운동을 도울 수 있나?", "author": "조의준"}
+{"query_id": "HT14_keywords", "intent_id": "HT14", "split": "test", "input_type": "keywords", "text": "하수처리장 방류수 드론 야간 수질 감시", "author": "조의준"}
+{"query_id": "HT14_sentence", "intent_id": "HT14", "split": "test", "input_type": "sentence", "text": "드론으로 하수처리장에서 나오는 물의 오염 여부를 밤에도 확인할 수 있는 기술", "author": "조의준"}
+{"query_id": "HT15_keywords", "intent_id": "HT15", "split": "test", "input_type": "keywords", "text": "레이저 위치 추적 센서", "author": "조의준"}
+{"query_id": "HT15_sentence", "intent_id": "HT15", "split": "test", "input_type": "sentence", "text": "레이저와 센서를 이용한 위치 추적 관련 특허 찾아줘", "author": "조의준"}
+{"query_id": "HT16_keywords", "intent_id": "HT16", "split": "test", "input_type": "keywords", "text": "커피 로스팅 기계 생두 자동 계량 공급", "author": "조의준"}
+{"query_id": "HT16_sentence", "intent_id": "HT16", "split": "test", "input_type": "sentence", "text": "커피 로스팅 기계에 생두를 넣을 때 필요한 양만 자동으로 재서 공급하는 장치가 있을까요?", "author": "조의준"}
+{"query_id": "HT17_keywords", "intent_id": "HT17", "split": "test", "input_type": "keywords", "text": "콩나물용 콩 배꼽 색 품종 개량", "author": "조의준"}
+{"query_id": "HT17_sentence", "intent_id": "HT17", "split": "test", "input_type": "sentence", "text": "콩나물에 쓰는 콩의 배꼽 부분 색을 바꾸는 품종 개량 방법을 조사하고 있습니다.", "author": "조의준"}
+{"query_id": "HT18_keywords", "intent_id": "HT18", "split": "test", "input_type": "keywords", "text": "광산란 세균 증식 검출", "author": "조의준"}
+{"query_id": "HT18_sentence", "intent_id": "HT18", "split": "test", "input_type": "sentence", "text": "검체에서 세균이 증식하는 걸 빛의 산란을 이용해서 확인할 수 있어?", "author": "조의준"}
+{"query_id": "HT19_keywords", "intent_id": "HT19", "split": "test", "input_type": "keywords", "text": "뾰족한 다층 탄소나노튜브 플라즈마 합성", "author": "조의준"}
+{"query_id": "HT19_sentence", "intent_id": "HT19", "split": "test", "input_type": "sentence", "text": "플라즈마를 이용해 끝이 뾰족한 다층 CNT를 만드는 공정에 관한 특허가 필요합니다.", "author": "조의준"}
+{"query_id": "HT20_keywords", "intent_id": "HT20", "split": "test", "input_type": "keywords", "text": "석유계 원료 파라자일렌 제조 공정", "author": "조의준"}
+{"query_id": "HT20_sentence", "intent_id": "HT20", "split": "test", "input_type": "sentence", "text": "석유계 원료로 파라자일렌을 생산하는 공정 관련 특허 검색해줘", "author": "조의준"}
+{"query_id": "HT21_keywords", "intent_id": "HT21", "split": "test", "input_type": "keywords", "text": "발사체 커넥터 공압식 고정 장치", "author": "조의준"}
+{"query_id": "HT21_sentence", "intent_id": "HT21", "split": "test", "input_type": "sentence", "text": "발사체에 연결되는 커넥터를 공압으로 고정하는 구조에 대한 특허를 찾고 있습니다.", "author": "조의준"}
+{"query_id": "HT22_keywords", "intent_id": "HT22", "split": "test", "input_type": "keywords", "text": "CCTV 카메라 연동 이상상황 감지 객체 추적", "author": "조의준"}
+{"query_id": "HT22_sentence", "intent_id": "HT22", "split": "test", "input_type": "sentence", "text": "CCTV 한 대에서 이상 상황이 감지되면 다른 카메라와 연동해서 대상을 계속 추적할 수 있을까?", "author": "조의준"}
+{"query_id": "HT23_keywords", "intent_id": "HT23", "split": "test", "input_type": "keywords", "text": "폐 테니스 라켓 줄 재활용 분리", "author": "조의준"}
+{"query_id": "HT23_sentence", "intent_id": "HT23", "split": "test", "input_type": "sentence", "text": "테니스 라켓 줄을 교체하고 나면 그냥 버리던데, 사용한 줄을 분리해서 재활용하는 기술도 있나요?", "author": "조의준"}
+{"query_id": "HT24_keywords", "intent_id": "HT24", "split": "test", "input_type": "keywords", "text": "UWB 다중 기기 거리 측정 보안", "author": "조의준"}
+{"query_id": "HT24_sentence", "intent_id": "HT24", "split": "test", "input_type": "sentence", "text": "UWB를 활용해 여러 기기와의 거리를 측정하는 방식 중 보안을 고려한 기술을 찾아보고 싶습니다.", "author": "조의준"}
+{"query_id": "HT25_keywords", "intent_id": "HT25", "split": "test", "input_type": "keywords", "text": "가로등 정보 지도 야간 어두운 길 회피", "author": "조의준"}
+{"query_id": "HT25_sentence", "intent_id": "HT25", "split": "test", "input_type": "sentence", "text": "지도에 가로등 정보를 표시해서 밤에 가로등이 없는 길을 피할 수 있게 해주는 기술 없나", "author": "조의준"}
+{"query_id": "HT26_keywords", "intent_id": "HT26", "split": "test", "input_type": "keywords", "text": "SAR 레이더 RF 증폭기 신호 평탄도 보정", "author": "조아영"}
+{"query_id": "HT26_sentence", "intent_id": "HT26", "split": "test", "input_type": "sentence", "text": "SAR에서 RF 증폭기를 거치면서 생기는 신호의 평탄도 저하를 보정하는 기술 사례", "author": "조아영"}
+{"query_id": "HT27_keywords", "intent_id": "HT27", "split": "test", "input_type": "keywords", "text": "부유식 해상구조물 파도 흔들림 감소 파력 발전", "author": "조아영"}
+{"query_id": "HT27_sentence", "intent_id": "HT27", "split": "test", "input_type": "sentence", "text": "바다에 떠 있는 구조물이 파도에 덜 흔들리게 하면서 파력으로 전기도 생산하는 장치가 있는지 궁금해요.", "author": "조아영"}
+{"query_id": "HT28_keywords", "intent_id": "HT28", "split": "test", "input_type": "keywords", "text": "과립형 탄산칼슘 토양개량제 물 분산", "author": "조아영"}
+{"query_id": "HT28_sentence", "intent_id": "HT28", "split": "test", "input_type": "sentence", "text": "탄산칼슘으로 만든 알갱이 형태의 토양개량제가 물에 닿으면 잘 퍼지도록 하는 방법", "author": "조아영"}
+{"query_id": "HT29_keywords", "intent_id": "HT29", "split": "test", "input_type": "keywords", "text": "암 줄기세포 성장 억제 조성물 유방암 대장암", "author": "조아영"}
+{"query_id": "HT29_sentence", "intent_id": "HT29", "split": "test", "input_type": "sentence", "text": "유방암이나 대장암의 암 줄기세포 성장을 억제하는 성분에 관한 특허를 알려주세요.", "author": "조아영"}
+{"query_id": "HT30_keywords", "intent_id": "HT30", "split": "test", "input_type": "keywords", "text": "폐목분 왕겨 재활용 고강도 합성목재", "author": "조아영"}
+{"query_id": "HT30_sentence", "intent_id": "HT30", "split": "test", "input_type": "sentence", "text": "버려지는 나무 가루랑 왕겨를 활용해서 강도가 높은 합성목재를 만들 수 있을까", "author": "조아영"}
+{"query_id": "HT31_keywords", "intent_id": "HT31", "split": "test", "input_type": "keywords", "text": "원전 해체 폐기물 처리 비용 예측", "author": "조아영"}
+{"query_id": "HT31_sentence", "intent_id": "HT31", "split": "test", "input_type": "sentence", "text": "원자력 발전소를 해체할 때 발생하는 폐기물의 처리 비용을 미리 계산하는 시스템에 대해 조사하고 싶습니다.", "author": "조아영"}
+{"query_id": "HT32_keywords", "intent_id": "HT32", "split": "test", "input_type": "keywords", "text": "해상 감시 드론 바다 위 충전", "author": "조아영"}
+{"query_id": "HT32_sentence", "intent_id": "HT32", "split": "test", "input_type": "sentence", "text": "바다에서 감시용 드론을 쓰다가 배터리가 부족하면 육지로 복귀하지 않고 해상에서 충전하는 방법이 있을까?", "author": "조아영"}
+{"query_id": "HT33_keywords", "intent_id": "HT33", "split": "test", "input_type": "keywords", "text": "부압식 스프링클러 헤드 밸브 작은 힘 분리", "author": "조아영"}
+{"query_id": "HT33_sentence", "intent_id": "HT33", "split": "test", "input_type": "sentence", "text": "부압식 스프링클러에서 적은 힘으로 밸브가 떨어지게 하는 헤드 구조 관련 특허", "author": "조아영"}
+{"query_id": "HT34_keywords", "intent_id": "HT34", "split": "test", "input_type": "keywords", "text": "축사 환경센서 먼지 습기 보호", "author": "조아영"}
+{"query_id": "HT34_sentence", "intent_id": "HT34", "split": "test", "input_type": "sentence", "text": "축사에 환경 측정용 센서를 설치하면 먼지나 습기의 영향을 많이 받을 것 같은데 이를 방지하는 장치도 개발됐나요?", "author": "조아영"}
+{"query_id": "HT35_keywords", "intent_id": "HT35", "split": "test", "input_type": "keywords", "text": "스마트폰 다중 통신 포트 병렬 데이터 전송", "author": "조아영"}
+{"query_id": "HT35_sentence", "intent_id": "HT35", "split": "test", "input_type": "sentence", "text": "스마트폰에서 데이터를 여러 통신 포트로 나눠서 동시에 보내는 기술 찾아줘.", "author": "조아영"}
+{"query_id": "HT36_keywords", "intent_id": "HT36", "split": "test", "input_type": "keywords", "text": "경량 기포콘크리트 벽체 패널 방수", "author": "조아영"}
+{"query_id": "HT36_sentence", "intent_id": "HT36", "split": "test", "input_type": "sentence", "text": "경량 기포콘크리트로 만든 벽체에 습기가 스며들지 않게 하는 패널 구조가 필요해.", "author": "조아영"}
+{"query_id": "HT37_keywords", "intent_id": "HT37", "split": "test", "input_type": "keywords", "text": "CCTV 딥러닝 영상 분석 GNSS 위치 좌표", "author": "조아영"}
+{"query_id": "HT37_sentence", "intent_id": "HT37", "split": "test", "input_type": "sentence", "text": "CCTV 영상을 딥러닝으로 분석하면서 영상에 찍힌 대상의 실제 위치를 GNSS 좌표로 파악할 수 있는 기술이 궁금합니다.", "author": "조아영"}
+{"query_id": "HT38_keywords", "intent_id": "HT38", "split": "test", "input_type": "keywords", "text": "태양광 발전량 날씨 비교 유지보수 알림", "author": "조아영"}
+{"query_id": "HT38_sentence", "intent_id": "HT38", "split": "test", "input_type": "sentence", "text": "태양광 발전량이 날씨에 비해 적게 나오면 어떤 관리를 해야 하는지 알려주는 시스템 있을까요", "author": "조아영"}
+{"query_id": "HT39_keywords", "intent_id": "HT39", "split": "test", "input_type": "keywords", "text": "살모넬라 박테리오파지 감염 예방 치료", "author": "조아영"}
+{"query_id": "HT39_sentence", "intent_id": "HT39", "split": "test", "input_type": "sentence", "text": "살모넬라 감염을 예방하거나 치료하는 데 박테리오파지를 이용한 특허가 있는지 찾아보고 싶어요.", "author": "조아영"}
+{"query_id": "HT40_keywords", "intent_id": "HT40", "split": "test", "input_type": "keywords", "text": "메신저 블록체인 대화 기록 서버 삭제 개인정보 보호", "author": "조아영"}
+{"query_id": "HT40_sentence", "intent_id": "HT40", "split": "test", "input_type": "sentence", "text": "메신저에서 개인정보 보호를 위해 블록체인을 활용하고 서버에 남아 있는 대화 기록을 삭제하는 방식의 특허를 찾아줘.", "author": "조아영"}
+{"query_id": "HT41_keywords", "intent_id": "HT41", "split": "test", "input_type": "keywords", "text": "고강도 용융 아연도금 강판 가공성 개선", "author": "조아영"}
+{"query_id": "HT41_sentence", "intent_id": "HT41", "split": "test", "input_type": "sentence", "text": "용융 아연도금 강판의 강도와 가공성을 동시에 높이려면 어떤 제조 방법을 쓰나요?", "author": "조아영"}
+{"query_id": "HT42_keywords", "intent_id": "HT42", "split": "test", "input_type": "keywords", "text": "전기차 무선충전 주차 위치 자동 정렬", "author": "조아영"}
+{"query_id": "HT42_sentence", "intent_id": "HT42", "split": "test", "input_type": "sentence", "text": "전기차를 무선으로 충전할 때 차 위치가 안 맞으면 충전 위치에 맞춰 자동으로 주차해 주는 기능", "author": "조아영"}
+{"query_id": "HT43_keywords", "intent_id": "HT43", "split": "test", "input_type": "keywords", "text": "위성 원격 관측 쌍안 망원경", "author": "조아영"}
+{"query_id": "HT43_sentence", "intent_id": "HT43", "split": "test", "input_type": "sentence", "text": "인공위성에서 원격 관측용으로 망원경 두 개를 결합해 사용하는 설계가 있나요?", "author": "조아영"}
+{"query_id": "HT44_keywords", "intent_id": "HT44", "split": "test", "input_type": "keywords", "text": "화재 감지 휴대폰 알림 현장 사진 전송", "author": "조아영"}
+{"query_id": "HT44_sentence", "intent_id": "HT44", "split": "test", "input_type": "sentence", "text": "집 밖에 있을 때 불이 나면 화재 알림이랑 현장 사진을 휴대폰으로 받을 수 있는 장치가 있을까", "author": "조아영"}
+{"query_id": "HT45_keywords", "intent_id": "HT45", "split": "test", "input_type": "keywords", "text": "도로 물분사 미세먼지 저감 블랙아이스 방지", "author": "조아영"}
+{"query_id": "HT45_sentence", "intent_id": "HT45", "split": "test", "input_type": "sentence", "text": "도로에 물을 뿌려 미세먼지를 줄이는 시설이 겨울철에는 블랙아이스도 방지할 수 있는지 관련 기술을 찾고 있습니다.", "author": "조아영"}
+{"query_id": "HT46_keywords", "intent_id": "HT46", "split": "test", "input_type": "keywords", "text": "캠핑용품 대여 구매 보관 텐트 세척 앱", "author": "조아영"}
+{"query_id": "HT46_sentence", "intent_id": "HT46", "split": "test", "input_type": "sentence", "text": "캠핑용품을 사고 빌리는 것뿐 아니라 장비 보관이나 텐트 세척까지 한 앱에서 신청할 수 있는 플랫폼 찾아줘", "author": "조아영"}
+{"query_id": "HT47_keywords", "intent_id": "HT47", "split": "test", "input_type": "keywords", "text": "아파트 화재 AI 감지 대피 인명구조", "author": "조아영"}
+{"query_id": "HT47_sentence", "intent_id": "HT47", "split": "test", "input_type": "sentence", "text": "아파트에서 화재가 발생했을 때 AI를 이용해서 화재를 감지하고 입주민의 대피나 구조를 돕는 시스템", "author": "조아영"}
+{"query_id": "HT48_keywords", "intent_id": "HT48", "split": "test", "input_type": "keywords", "text": "적외선 센서 성능 시험 가상 영상", "author": "조아영"}
+{"query_id": "HT48_sentence", "intent_id": "HT48", "split": "test", "input_type": "sentence", "text": "실제 물체 없이 가상 영상으로 적외선 센서의 성능을 시험하는 장비에 대해 조사 중입니다.", "author": "조아영"}
+{"query_id": "HT49_keywords", "intent_id": "HT49", "split": "test", "input_type": "keywords", "text": "발전 전력 배터리 저장 전기차 충전", "author": "조아영"}
+{"query_id": "HT49_sentence", "intent_id": "HT49", "split": "test", "input_type": "sentence", "text": "발전기로 생산한 전기를 배터리에 저장해 뒀다가 전기차 충전에 쓰는 시스템이 있는지 궁금해.", "author": "조아영"}
+{"query_id": "HT50_keywords", "intent_id": "HT50", "split": "test", "input_type": "keywords", "text": "친환경 고양이 모래 야자 원료 탈취 퇴비화", "author": "조아영"}
+{"query_id": "HT50_sentence", "intent_id": "HT50", "split": "test", "input_type": "sentence", "text": "야자수에서 얻은 원료로 고양이 모래를 만들면 냄새도 줄이고 사용 후에 퇴비로 쓸 수 있을까요?", "author": "조아영"}

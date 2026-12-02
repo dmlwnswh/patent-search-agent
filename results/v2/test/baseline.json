@@ -1,0 +1,4922 @@
+{
+  "method": "bm25",
+  "config": {
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "mixed",
+    "top_k": 10,
+    "fields": [
+      "invention_title",
+      "abstract",
+      "claims"
+    ],
+    "query_term_frequency": "binary"
+  },
+  "corpus_sha256": "b82a0c0f3751be88cc36ca5cc646971e6739dab6eda273a6692b4d45eb99d6d6",
+  "corpus_documents": 49787,
+  "queries_sha256": "f5ad0b3fe8d5756258ce2446047e127d6d3a9187bac2c6ec9dcff86f30b8dcc2",
+  "original_queries_sha256": "63c714a7a1cf82293d000fa71fa2cc380ff2c654129417423f507598cdc36751",
+  "results": [
+    {
+      "query_id": "HT01_keywords",
+      "intent_id": "HT01",
+      "input_type": "keywords",
+      "query": "해양구조물 해수 청수 자동 공급 전환",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20130065839a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20120003156b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20170124897b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140074127a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170016804a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090095159a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20067016028b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150112981b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20090006676a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20110066415a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT01_sentence",
+      "intent_id": "HT01",
+      "input_type": "sentence",
+      "query": "해양구조물에서 바닷물과 담수의 공급을 자동으로 전환할 수 있을까?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2004503417a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200075468b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150060447a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120003156b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20040028843y1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140159977a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20130085804a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130120017a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210012972a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20120048843a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT02_keywords",
+      "intent_id": "HT02",
+      "input_type": "keywords",
+      "query": "OLED 전극 연결부 신뢰성 개선",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20000003394b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20060039898a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210037287b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160184019a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190144123a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160161278a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20210131210a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170029646b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190091409a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210058697a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT02_sentence",
+      "intent_id": "HT02",
+      "input_type": "sentence",
+      "query": "OLED 전극 연결부의 신뢰성을 높이는 구조를 찾고 싶어.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210164581a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20220007928a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210076182a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210013408a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20160055726b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200171989b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20010017867b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150149269a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210002214a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090097087b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT03_keywords",
+      "intent_id": "HT03",
+      "input_type": "keywords",
+      "query": "광산 갱도 깊이 지반침하 예측",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20110060482b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20080028962b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190167243b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150073718b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20110144028b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150019983b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20020018569a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180144807b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20220092425b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200178513a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT03_sentence",
+      "intent_id": "HT03",
+      "input_type": "sentence",
+      "query": "광산의 갱도 깊이를 이용해서 지반침하 위험을 예측할 수 있나?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20080028962b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110060482b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190167243b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150073718b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180144807b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20110144028b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20020018569a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190155312b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20220000381a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20220049435b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT04_keywords",
+      "intent_id": "HT04",
+      "input_type": "keywords",
+      "query": "국방 영상 추적 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150057238b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140057050b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20237009137a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180159267b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20120029816b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20080100216b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180058095b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20080100218b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200077862a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210035962a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT04_sentence",
+      "intent_id": "HT04",
+      "input_type": "sentence",
+      "query": "국방 분야에서 사용되는 영상 추적 기술에 대해 알고 싶어.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150057238b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140057050b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150183663b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150173424b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200128794a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210029739a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170157094a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190067886b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200177325a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200177326a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT05_keywords",
+      "intent_id": "HT05",
+      "input_type": "keywords",
+      "query": "비정형 건축 패널 3D 프린팅 시간 단축",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190177514b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190177001a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210144996b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170021573b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190005435b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200090790b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180140691b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210086558b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20130096396b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180140690b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT05_sentence",
+      "intent_id": "HT05",
+      "input_type": "sentence",
+      "query": "3D 프린터로 비정형 건축 패널을 빠르게 생산하는 방법",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190177001a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190177514b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210144996b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20130096396b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20227015204a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170021573b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190005435b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180140691b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180151026b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210086558b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT06_keywords",
+      "intent_id": "HT06",
+      "input_type": "keywords",
+      "query": "가축 깔짚 분뇨 악취 감소",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180115335a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190019714b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080040782a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120051345b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20150140031b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200156523a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180135385a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180141751b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20120038336b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20070023116b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT06_sentence",
+      "intent_id": "HT06",
+      "input_type": "sentence",
+      "query": "축사 바닥에 사용하는 깔짚으로 가축 분뇨 냄새를 줄일 수 있을까?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180115335a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20150183207b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20220028095a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200005260b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20120038336b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140115431b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20150098842b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180158534b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200043420a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200173054b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT07_keywords",
+      "intent_id": "HT07",
+      "input_type": "keywords",
+      "query": "누워서 사용하는 손가락 재활기구",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20130007812a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100086767a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190132801b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210180998a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140155936b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210173982a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170109455b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150176563b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210128653b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2020013575b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT07_sentence",
+      "intent_id": "HT07",
+      "input_type": "sentence",
+      "query": "누워서도 손가락 재활운동을 할 수 있는 기구를 찾고 있어.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170109455b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20130007812a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180028774b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20100086767a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190132801b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100038257b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2006353930b2"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2010156231a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210180998a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150101705b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT08_keywords",
+      "intent_id": "HT08",
+      "input_type": "keywords",
+      "query": "바닥용 고강도 미끄럼 방지 에폭시",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20220039789b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210059533b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20020088077b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150178061b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130024488b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100070182b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20110073831b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200088248b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20217003643a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170006111b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT08_sentence",
+      "intent_id": "HT08",
+      "input_type": "sentence",
+      "query": "강도가 높으면서 미끄럼 방지도 되는 바닥용 에폭시 도료가 있을까?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20220039789b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200088248b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190027601b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20100070182b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210059533b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100003213b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20120022747b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20127018383b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190040603b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090020052b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT09_keywords",
+      "intent_id": "HT09",
+      "input_type": "keywords",
+      "query": "좁은 공간 검사 보수 로봇팔",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120076089b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210068995b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210136175a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20130081534b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200156167b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20180000775b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20000003886b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200095454a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200109167b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090013992b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT09_sentence",
+      "intent_id": "HT09",
+      "input_type": "sentence",
+      "query": "좁은 공간에서 검사나 보수 작업을 할 수 있는 로봇팔을 찾고 있어.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2008504174a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20130081534b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200095454a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180087129a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220180095b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210068995b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20090013992b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200151523a"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2000309719a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20070086262b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT10_keywords",
+      "intent_id": "HT10",
+      "input_type": "keywords",
+      "query": "액화가스 저장탱크 증발가스 감소",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20130166858b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190131779b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150150132b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160065777a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210011259b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200056473b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190091297b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150126213b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140013729b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160068288b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT10_sentence",
+      "intent_id": "HT10",
+      "input_type": "sentence",
+      "query": "액화가스 저장탱크에서 발생하는 증발가스를 줄이는 방법이 궁금해.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180172090b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20160065777a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150150132b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180082509b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210011090b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150072108b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160050170b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20160094240b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170175473b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190042622b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT11_keywords",
+      "intent_id": "HT11",
+      "input_type": "keywords",
+      "query": "지진 건물 붕괴 위험 감지 알림",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180126061b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210030151b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180085026b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150163583b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140012551b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210137362b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20140004924b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20060037300b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170139072a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20130047405b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT11_sentence",
+      "intent_id": "HT11",
+      "input_type": "sentence",
+      "query": "지진 발생 시 건물이 무너질 위험이 있는지 감지해서 알려주는 기술을 찾아줘.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20050114610a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110054524b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140150796a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170068667b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170065950b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140012551b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200033774a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20070110794a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20230019611b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180126061b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT12_keywords",
+      "intent_id": "HT12",
+      "input_type": "keywords",
+      "query": "내연기관 배기가스 히터 후처리 장치 연결 구조",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180050656b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190130026a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080024536a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190046217a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190067801a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20220109609a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20077017609b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20070009237b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140020182b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20220106525a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT12_sentence",
+      "intent_id": "HT12",
+      "input_type": "sentence",
+      "query": "내연기관 배기가스를 가열하는 히터와 배기가스 후처리 장치는 어떤 구조로 연결하는지 관련 특허가 궁금합니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20080024536a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190046217a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190130026a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190067801a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180050656b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20220128295a"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2021208637a"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2014031384b2"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20127000360b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20140020182b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT13_keywords",
+      "intent_id": "HT13",
+      "input_type": "keywords",
+      "query": "VR 외사시 재활 눈 운동 게임",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200016552b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190012450b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200101825b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190160666a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140155131a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140163750b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20060064601a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190014792b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210018126a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180067446a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT13_sentence",
+      "intent_id": "HT13",
+      "input_type": "sentence",
+      "query": "VR 게임을 활용해서 외사시 환자의 눈 운동을 도울 수 있나?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200016552b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20220013510a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20147031136a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170001892a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140155131a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20070043763b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2016570008a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170168865a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140163750b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200076557b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT14_keywords",
+      "intent_id": "HT14",
+      "input_type": "keywords",
+      "query": "하수처리장 방류수 드론 야간 수질 감시",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180049896b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180049901b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20110013304b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190075061a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20060092986b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170118685b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190026461b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20120025186b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200100563a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20120040064b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT14_sentence",
+      "intent_id": "HT14",
+      "input_type": "sentence",
+      "query": "드론으로 하수처리장에서 나오는 물의 오염 여부를 밤에도 확인할 수 있는 기술",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190120200a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180084857b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180049896b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180049901b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190082153b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20000058046a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20100127578b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170116467b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170004204b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200154599b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT15_keywords",
+      "intent_id": "HT15",
+      "input_type": "keywords",
+      "query": "레이저 위치 추적 센서",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200093114b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190178743b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180035883b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20220011445b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190046972b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200118527b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200067056b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20197003900a"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2019224047a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20197032272a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT15_sentence",
+      "intent_id": "HT15",
+      "input_type": "sentence",
+      "query": "레이저와 센서를 이용한 위치 추적 관련 특허 찾아줘",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200093114b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110095461b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20197032272a"
+        },
+        {
+          "rank": 4,
+          "document_id": "jp2019224047a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220011445b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190178743b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20130103141a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20087018774a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20090039613b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190059819b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT16_keywords",
+      "intent_id": "HT16",
+      "input_type": "keywords",
+      "query": "커피 로스팅 기계 생두 자동 계량 공급",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120079755b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20120079756b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180146580b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190100661b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190074919b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140028608b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2022543518a"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2021573316a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20130084808b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210136149b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT16_sentence",
+      "intent_id": "HT16",
+      "input_type": "sentence",
+      "query": "커피 로스팅 기계에 생두를 넣을 때 필요한 양만 자동으로 재서 공급하는 장치가 있을까요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120079755b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20120079756b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190100661b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140028608b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180146580b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190074919b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20050133368a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200064156a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140142438b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200168565b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT17_keywords",
+      "intent_id": "HT17",
+      "input_type": "keywords",
+      "query": "콩나물용 콩 배꼽 색 품종 개량",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190146161b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140125230b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180150816b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20067002052b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20020080822a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200132084b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20157020016b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130125262b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180165732b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20080042541b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT17_sentence",
+      "intent_id": "HT17",
+      "input_type": "sentence",
+      "query": "콩나물에 쓰는 콩의 배꼽 부분 색을 바꾸는 품종 개량 방법을 조사하고 있습니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20087018774a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110006244b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20110072170b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120082294a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200109757a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090033934a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20000017770a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190158712a"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2012032189b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200132084b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT18_keywords",
+      "intent_id": "HT18",
+      "input_type": "keywords",
+      "query": "광산란 세균 증식 검출",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20117022598a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180145128b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2022550688a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190158823b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140089798b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20130165294b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20220023320a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200109224a"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2017240167b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20110081156a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT18_sentence",
+      "intent_id": "HT18",
+      "input_type": "sentence",
+      "query": "검체에서 세균이 증식하는 걸 빛의 산란을 이용해서 확인할 수 있어?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20160099153a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210075214a"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2021532522a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160081702b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20060107802b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140047340b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170129757b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20090066884b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180144769b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20107002605a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT19_keywords",
+      "intent_id": "HT19",
+      "input_type": "keywords",
+      "query": "뾰족한 다층 탄소나노튜브 플라즈마 합성",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20050101900a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20020078237a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20040022064b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20070113109b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "jp2002001815b2"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20110072994a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20120003549b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170005350b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20047007130b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160030704b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT19_sentence",
+      "intent_id": "HT19",
+      "input_type": "sentence",
+      "query": "플라즈마를 이용해 끝이 뾰족한 다층 CNT를 만드는 공정에 관한 특허가 필요합니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150051475b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20090110682b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190044026b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120033751b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr19950034803b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20030064924b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20070137120a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210015552a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20040049730b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20020007407b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT20_keywords",
+      "intent_id": "HT20",
+      "input_type": "keywords",
+      "query": "석유계 원료 파라자일렌 제조 공정",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20107022929a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20070085347b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20217015060a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160088590b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20030071859a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20217036735a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20197010150a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20077007336a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20097011819b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2011067082b2"
+        }
+      ]
+    },
+    {
+      "query_id": "HT20_sentence",
+      "intent_id": "HT20",
+      "input_type": "sentence",
+      "query": "석유계 원료로 파라자일렌을 생산하는 공정 관련 특허 검색해줘",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20070085347b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20217015060a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20107022929a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20217036735a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20030071859a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20197019749b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20097011819b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20160088590b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2021573357b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090125343b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT21_keywords",
+      "intent_id": "HT21",
+      "input_type": "keywords",
+      "query": "발사체 커넥터 공압식 고정 장치",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20130125262b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20160115520b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20060082538b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20090051711b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140060675a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170145297b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180128227b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20120040064b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2017157846b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190178526b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT21_sentence",
+      "intent_id": "HT21",
+      "input_type": "sentence",
+      "query": "발사체에 연결되는 커넥터를 공압으로 고정하는 구조에 대한 특허를 찾고 있습니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20087018774a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20130125262b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20170145297b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140060675a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200109757a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160122959a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20120082294a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20000017770a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20090033934a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190158712a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT22_keywords",
+      "intent_id": "HT22",
+      "input_type": "keywords",
+      "query": "CCTV 카메라 연동 이상상황 감지 객체 추적",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170098308b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180081144b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180120693b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200077811b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170030765a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200063322a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20150091205b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200077921a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170010702b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200132064b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT22_sentence",
+      "intent_id": "HT22",
+      "input_type": "sentence",
+      "query": "CCTV 한 대에서 이상 상황이 감지되면 다른 카메라와 연동해서 대상을 계속 추적할 수 있을까?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20220097636b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100002903b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20070004071a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20050086687b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190077928b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140029410b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170030765a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20010005668b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210185170b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180120693b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT23_keywords",
+      "intent_id": "HT23",
+      "input_type": "keywords",
+      "query": "폐 테니스 라켓 줄 재활용 분리",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20217033071a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20157036077b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2020548808b2"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20070006022b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20100065902b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20010030994b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20227031128a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130009863b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20030006510b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20207003615a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT23_sentence",
+      "intent_id": "HT23",
+      "input_type": "sentence",
+      "query": "테니스 라켓 줄을 교체하고 나면 그냥 버리던데, 사용한 줄을 분리해서 재활용하는 기술도 있나요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20217033071a"
+        },
+        {
+          "rank": 2,
+          "document_id": "jp2020548808b2"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20157036077b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20060023461a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20090110852b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090007519a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20060114968a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20050033063a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20110001212b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20217026546a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT24_keywords",
+      "intent_id": "HT24",
+      "input_type": "keywords",
+      "query": "UWB 다중 기기 거리 측정 보안",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20220170504a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180107870b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20120111446a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20220035505b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190023279a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090017825b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170063655b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190158862a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20160065849b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20207027977a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT24_sentence",
+      "intent_id": "HT24",
+      "input_type": "sentence",
+      "query": "UWB를 활용해 여러 기기와의 거리를 측정하는 방식 중 보안을 고려한 기술을 찾아보고 싶습니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200155398b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200087986a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20130129457a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20000053640a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210010652b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20130041411a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190150661b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210030137a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20087018774a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210011638b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT25_keywords",
+      "intent_id": "HT25",
+      "input_type": "keywords",
+      "query": "가로등 정보 지도 야간 어두운 길 회피",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200082486a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210132731a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20220079112b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20080034325a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20120072480b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210017300b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20150030678b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20110018360b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20040018677b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190113265b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT25_sentence",
+      "intent_id": "HT25",
+      "input_type": "sentence",
+      "query": "지도에 가로등 정보를 표시해서 밤에 가로등이 없는 길을 피할 수 있게 해주는 기술 없나",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210132731a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20110018360b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190113265b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210127180b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "jp2002163779a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100040563a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20000046858a"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2020536801b2"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150050864b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20000004059a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT26_keywords",
+      "intent_id": "HT26",
+      "input_type": "keywords",
+      "query": "SAR 레이더 RF 증폭기 신호 평탄도 보정",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200159327a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20090083776b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080112646b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150129294b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200005186a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20157005768a"
+        },
+        {
+          "rank": 7,
+          "document_id": "jp2018534159b2"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20090079040b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200084924b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150107053b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT26_sentence",
+      "intent_id": "HT26",
+      "input_type": "sentence",
+      "query": "SAR에서 RF 증폭기를 거치면서 생기는 신호의 평탄도 저하를 보정하는 기술 사례",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200159327a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20090083776b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080112646b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20130085181b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20100068071a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20180094210b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20067001216b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20097027193a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20037009594a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150097516a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT27_keywords",
+      "intent_id": "HT27",
+      "input_type": "keywords",
+      "query": "부유식 해상구조물 파도 흔들림 감소 파력 발전",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180125395a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210065827b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140062443b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20010048420a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130086268a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160039153a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20090029346a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20140056463b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20227039092a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090119260b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT27_sentence",
+      "intent_id": "HT27",
+      "input_type": "sentence",
+      "query": "바다에 떠 있는 구조물이 파도에 덜 흔들리게 하면서 파력으로 전기도 생산하는 장치가 있는지 궁금해요.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20077026533b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20130129754a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20070110655a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120120816b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130085804a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20130165223a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20127026364a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20140119995a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20110033812b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20050025702a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT28_keywords",
+      "intent_id": "HT28",
+      "input_type": "keywords",
+      "query": "과립형 탄산칼슘 토양개량제 물 분산",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120069299b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20137018046a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20070034546b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140091616b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200020023b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200166831b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20010017976b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190104838b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20080075455a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20070068363b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT28_sentence",
+      "intent_id": "HT28",
+      "input_type": "sentence",
+      "query": "탄산칼슘으로 만든 알갱이 형태의 토양개량제가 물에 닿으면 잘 퍼지도록 하는 방법",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190104838b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200166831b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200103647b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180165732b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200020023b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190104006b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190006707b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200031302b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20140091616b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20120069299b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT29_keywords",
+      "intent_id": "HT29",
+      "input_type": "keywords",
+      "query": "암 줄기세포 성장 억제 조성물 유방암 대장암",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170033854b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200126398a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200159963a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210024498a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140135813b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150056728b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20087022643a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170071824a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20067022939a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190137755b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT29_sentence",
+      "intent_id": "HT29",
+      "input_type": "sentence",
+      "query": "유방암이나 대장암의 암 줄기세포 성장을 억제하는 성분에 관한 특허를 알려주세요.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170033854b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210024498a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200159963a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140135813b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20087022643a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200126398a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190127054b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150056728b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150056693b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160026311b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT30_keywords",
+      "intent_id": "HT30",
+      "input_type": "keywords",
+      "query": "폐목분 왕겨 재활용 고강도 합성목재",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180098480b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100108560a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20170022979b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20100004530b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20100081762b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090109050b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20070045053b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20090029791b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20080058510b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2022032140a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT30_sentence",
+      "intent_id": "HT30",
+      "input_type": "sentence",
+      "query": "버려지는 나무 가루랑 왕겨를 활용해서 강도가 높은 합성목재를 만들 수 있을까",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120084421b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200132782b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20100108560a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200132783b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180031179a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090091387a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20100004530b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2022032140a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20040105384b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160123769a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT31_keywords",
+      "intent_id": "HT31",
+      "input_type": "keywords",
+      "query": "원전 해체 폐기물 처리 비용 예측",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170151727b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140109150b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180127324b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200176102b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20070114474b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140064788a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160146656b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180029303b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200180191b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20110048673b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT31_sentence",
+      "intent_id": "HT31",
+      "input_type": "sentence",
+      "query": "원자력 발전소를 해체할 때 발생하는 폐기물의 처리 비용을 미리 계산하는 시스템에 대해 조사하고 싶습니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170151727b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180029303b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200187456a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20187035353a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20197038672b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140109150b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20050123563b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130112024b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr19997011445b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr19980038121a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT32_keywords",
+      "intent_id": "HT32",
+      "input_type": "keywords",
+      "query": "해상 감시 드론 바다 위 충전",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190017953b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180134659a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20200031111a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160148962b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "jp2020506180b2"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20180127433a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200004596a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190057505b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190090574b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190000556a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT32_sentence",
+      "intent_id": "HT32",
+      "input_type": "sentence",
+      "query": "바다에서 감시용 드론을 쓰다가 배터리가 부족하면 육지로 복귀하지 않고 해상에서 충전하는 방법이 있을까?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170154354b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180053955b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190017953b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20090044713b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180019118b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160070354a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180023580b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190090574b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180005321b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200077700b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT33_keywords",
+      "intent_id": "HT33",
+      "input_type": "keywords",
+      "query": "부압식 스프링클러 헤드 밸브 작은 힘 분리",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20147014181b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20157019390a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20107015609a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20167034141b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20117006752a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20020016182a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20000045604b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180068449b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20120010460b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160081002b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT33_sentence",
+      "intent_id": "HT33",
+      "input_type": "sentence",
+      "query": "부압식 스프링클러에서 적은 힘으로 밸브가 떨어지게 하는 헤드 구조 관련 특허",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20147014181b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20020016182a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20157019390a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20107015609a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20000045604b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20150117020a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20020019008b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20040034117b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210020270a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20060010233b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT34_keywords",
+      "intent_id": "HT34",
+      "input_type": "keywords",
+      "query": "축사 환경센서 먼지 습기 보호",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20110050530a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20140163249a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210150790a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170012353b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200119078a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190093121b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20150129524a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210006688b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20120063387b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20090097581a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT34_sentence",
+      "intent_id": "HT34",
+      "input_type": "sentence",
+      "query": "축사에 환경 측정용 센서를 설치하면 먼지나 습기의 영향을 많이 받을 것 같은데 이를 방지하는 장치도 개발됐나요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170044021b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20060102273a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180084857b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200107719b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130018430a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100130727b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20000064596b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200156167b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150129524a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210027206a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT35_keywords",
+      "intent_id": "HT35",
+      "input_type": "keywords",
+      "query": "스마트폰 다중 통신 포트 병렬 데이터 전송",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20110131125a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20050135342a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20150119379a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170093806b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20197024491a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20050014683b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160113333b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190103144b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150033085b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180001363b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT35_sentence",
+      "intent_id": "HT35",
+      "input_type": "sentence",
+      "query": "스마트폰에서 데이터를 여러 통신 포트로 나눠서 동시에 보내는 기술 찾아줘.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20050068136b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190142335b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20120085509a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20150178722b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20160060618a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20220041003a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20120008574b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130037545b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210118967a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170037363b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT36_keywords",
+      "intent_id": "HT36",
+      "input_type": "keywords",
+      "query": "경량 기포콘크리트 벽체 패널 방수",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20080035271a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20070001473a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20100044583a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210136406a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20140124487b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200168809a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180037013b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20070034546b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20120099885a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170119713b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT36_sentence",
+      "intent_id": "HT36",
+      "input_type": "sentence",
+      "query": "경량 기포콘크리트로 만든 벽체에 습기가 스며들지 않게 하는 패널 구조가 필요해.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20080035271a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210136406a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20070001473a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20100044583a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20120099885a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20130095865b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200168809a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20140124487b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20070044539a"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2016235422a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT37_keywords",
+      "intent_id": "HT37",
+      "input_type": "keywords",
+      "query": "CCTV 딥러닝 영상 분석 GNSS 위치 좌표",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200186663a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200164850b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180080993b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210186557b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200077916a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200077921a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200077862a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200077811b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200077878a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190173031b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT37_sentence",
+      "intent_id": "HT37",
+      "input_type": "sentence",
+      "query": "CCTV 영상을 딥러닝으로 분석하면서 영상에 찍힌 대상의 실제 위치를 GNSS 좌표로 파악할 수 있는 기술이 궁금합니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210122391b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180080961a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180163819a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210160378a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210093232b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20220107016b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20220090361b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190175362b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20150131815b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20220002624a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT38_keywords",
+      "intent_id": "HT38",
+      "input_type": "keywords",
+      "query": "태양광 발전량 날씨 비교 유지보수 알림",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20170088443a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190138653a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190150264a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200135017b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220002838a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190114236b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180087249b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20130011297b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170150550a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200003071b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT38_sentence",
+      "intent_id": "HT38",
+      "input_type": "sentence",
+      "query": "태양광 발전량이 날씨에 비해 적게 나오면 어떤 관리를 해야 하는지 알려주는 시스템 있을까요",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190138653a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20130125121b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190113265b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210008439b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180013441a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20110082907b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160099832a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20220079112b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20130011297b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170110065b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT39_keywords",
+      "intent_id": "HT39",
+      "input_type": "keywords",
+      "query": "살모넬라 박테리오파지 감염 예방 치료",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20070095643b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "jp2014530608b2"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080133909b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190150238a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20160176994b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160177893b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20170180963b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20077023513b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170176292b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20227040483a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT39_sentence",
+      "intent_id": "HT39",
+      "input_type": "sentence",
+      "query": "살모넬라 감염을 예방하거나 치료하는 데 박테리오파지를 이용한 특허가 있는지 찾아보고 싶어요.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2014530608b2"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20070095643b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20080133909b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20077023513b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20227040483a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190150238a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20160176994b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20160177893b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170180963b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20140148280b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT40_keywords",
+      "intent_id": "HT40",
+      "input_type": "keywords",
+      "query": "메신저 블록체인 대화 기록 서버 삭제 개인정보 보호",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180060438b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200169547a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190155943b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20070140758a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190152094b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20220049895b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200004328b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20160084132b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190088212b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190062016a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT40_sentence",
+      "intent_id": "HT40",
+      "input_type": "sentence",
+      "query": "메신저에서 개인정보 보호를 위해 블록체인을 활용하고 서버에 남아 있는 대화 기록을 삭제하는 방식의 특허를 찾아줘.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180060438b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200169547a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140035362b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20160084132b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20130129345a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20160159062b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190088212b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190028969a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20200161737b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200165952b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT41_keywords",
+      "intent_id": "HT41",
+      "input_type": "keywords",
+      "query": "고강도 용융 아연도금 강판 가공성 개선",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20017007932b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20090103541b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20117020089b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20167028034a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20050098326b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20107017447b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20097020920b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "jp2004335598b2"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2010507300b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "jp2010220715b2"
+        }
+      ]
+    },
+    {
+      "query_id": "HT41_sentence",
+      "intent_id": "HT41",
+      "input_type": "sentence",
+      "query": "용융 아연도금 강판의 강도와 가공성을 동시에 높이려면 어떤 제조 방법을 쓰나요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20090103541b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "jp2011510406b2"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20017007932b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20117020089b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20167028034a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20010086949b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20107017447b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr19990066762a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20087031864b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20077028456a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT42_keywords",
+      "intent_id": "HT42",
+      "input_type": "keywords",
+      "query": "전기차 무선충전 주차 위치 자동 정렬",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20120059352b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180136112a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180131435b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20110109471a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190149875b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20140192726b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20220078953b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20230041974b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190000343a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210010694b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT42_sentence",
+      "intent_id": "HT42",
+      "input_type": "sentence",
+      "query": "전기차를 무선으로 충전할 때 차 위치가 안 맞으면 충전 위치에 맞춰 자동으로 주차해 주는 기능",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190040029b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100009822b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20110109471a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20130116871a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20090095007b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20230041974b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200079025b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20190082708b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180067339b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200105147a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT43_keywords",
+      "intent_id": "HT43",
+      "input_type": "keywords",
+      "query": "위성 원격 관측 쌍안 망원경",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20167028536b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20100057397a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20040040098b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140147022b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200165450b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20190013608a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20050066405a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200150726b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "jp2014187328b2"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180130168b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT43_sentence",
+      "intent_id": "HT43",
+      "input_type": "sentence",
+      "query": "인공위성에서 원격 관측용으로 망원경 두 개를 결합해 사용하는 설계가 있나요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2015545731a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20167028536b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20040040098b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20157019509b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20110108673b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20100057397a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20140147022b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200165450b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20100020075b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150044386b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT44_keywords",
+      "intent_id": "HT44",
+      "input_type": "keywords",
+      "query": "화재 감지 휴대폰 알림 현장 사진 전송",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200150851a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20180123863a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20060013358b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170016288b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20010075648b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "jp2020091588a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190098794b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180115491b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20220060008b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170094458b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT44_sentence",
+      "intent_id": "HT44",
+      "input_type": "sentence",
+      "query": "집 밖에 있을 때 불이 나면 화재 알림이랑 현장 사진을 휴대폰으로 받을 수 있는 장치가 있을까",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "jp2017036464b2"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20170016288b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20180123863a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180042825b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200150851a"
+        },
+        {
+          "rank": 6,
+          "document_id": "jp2019196654b2"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20040065634a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20170117766a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170083548a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20200152346b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT45_keywords",
+      "intent_id": "HT45",
+      "input_type": "keywords",
+      "query": "도로 물분사 미세먼지 저감 블랙아이스 방지",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210115424b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200096875b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190151747b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210033781b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190153498b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200181623a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190021793b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20140123735b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180170651b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20220012238a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT45_sentence",
+      "intent_id": "HT45",
+      "input_type": "sentence",
+      "query": "도로에 물을 뿌려 미세먼지를 줄이는 시설이 겨울철에는 블랙아이스도 방지할 수 있는지 관련 기술을 찾고 있습니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190151747b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20087018774a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20170061238b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20190153498b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20200087986a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20200109757a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190021793b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20030057052a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20080017696b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20180081569b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT46_keywords",
+      "intent_id": "HT46",
+      "input_type": "keywords",
+      "query": "캠핑용품 대여 구매 보관 텐트 세척 앱",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200157364b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190086409b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210057800b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180152835a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180019964b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20230051701b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190153206a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20050089351b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20090021693b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20220082084b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT46_sentence",
+      "intent_id": "HT46",
+      "input_type": "sentence",
+      "query": "캠핑용품을 사고 빌리는 것뿐 아니라 장비 보관이나 텐트 세척까지 한 앱에서 신청할 수 있는 플랫폼 찾아줘",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20200157364b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20170068932b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190174708a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20080077541b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20220136440b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20050014622b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20210060106b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20200135642a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210024506a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190110397b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT47_keywords",
+      "intent_id": "HT47",
+      "input_type": "keywords",
+      "query": "아파트 화재 AI 감지 대피 인명구조",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210180346b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210180347b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210180341b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20120016108b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20070008462b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170111880a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180026309b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210138478b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190080249a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20210002837a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT47_sentence",
+      "intent_id": "HT47",
+      "input_type": "sentence",
+      "query": "아파트에서 화재가 발생했을 때 AI를 이용해서 화재를 감지하고 입주민의 대피나 구조를 돕는 시스템",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20070005881b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20150015103a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20140115360b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20210180346b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20210180347b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20080062658a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180094899b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180160635a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20210180336b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20190016963a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT48_keywords",
+      "intent_id": "HT48",
+      "input_type": "keywords",
+      "query": "적외선 센서 성능 시험 가상 영상",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150130569b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20200161627a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190169392a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20170088930b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20170178904a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170102586b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20180035883b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20120003732b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20170119427b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150144335b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT48_sentence",
+      "intent_id": "HT48",
+      "input_type": "sentence",
+      "query": "실제 물체 없이 가상 영상으로 적외선 센서의 성능을 시험하는 장비에 대해 조사 중입니다.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20150130569b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20160090981b1"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20217013531a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20140097581a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20190169392a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20210105862a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20150152512b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20150066744b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20050010344a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20150012397b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT49_keywords",
+      "intent_id": "HT49",
+      "input_type": "keywords",
+      "query": "발전 전력 배터리 저장 전기차 충전",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20210127586a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210161986a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20210028718a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180147545b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20160017164b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20170150550a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200020904b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20180064265b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20180062569b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20160080849a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT49_sentence",
+      "intent_id": "HT49",
+      "input_type": "sentence",
+      "query": "발전기로 생산한 전기를 배터리에 저장해 뒀다가 전기차 충전에 쓰는 시스템이 있는지 궁금해.",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20180131435b1"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20210127586a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20170150550a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20180021633b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20180147545b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20130042059b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20200167282b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20210125906b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20120003542b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20170037472a"
+        }
+      ]
+    },
+    {
+      "query_id": "HT50_keywords",
+      "intent_id": "HT50",
+      "input_type": "keywords",
+      "query": "친환경 고양이 모래 야자 원료 탈취 퇴비화",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190031516a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20190001487a"
+        },
+        {
+          "rank": 3,
+          "document_id": "kr20190084054b1"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20200066402b1"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20100044583a"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr19980051634b1"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20190030275b1"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20080008448b1"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20190010839a"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20120142002b1"
+        }
+      ]
+    },
+    {
+      "query_id": "HT50_sentence",
+      "intent_id": "HT50",
+      "input_type": "sentence",
+      "query": "야자수에서 얻은 원료로 고양이 모래를 만들면 냄새도 줄이고 사용 후에 퇴비로 쓸 수 있을까요?",
+      "validation_status": "valid",
+      "hits": [
+        {
+          "rank": 1,
+          "document_id": "kr20190031516a"
+        },
+        {
+          "rank": 2,
+          "document_id": "kr20030048495a"
+        },
+        {
+          "rank": 3,
+          "document_id": "jp2022549814a"
+        },
+        {
+          "rank": 4,
+          "document_id": "kr20087002686a"
+        },
+        {
+          "rank": 5,
+          "document_id": "kr20070025964b1"
+        },
+        {
+          "rank": 6,
+          "document_id": "kr20090021443a"
+        },
+        {
+          "rank": 7,
+          "document_id": "kr20030038971a"
+        },
+        {
+          "rank": 8,
+          "document_id": "kr20020077119a"
+        },
+        {
+          "rank": 9,
+          "document_id": "kr20100122533b1"
+        },
+        {
+          "rank": 10,
+          "document_id": "kr20050106833a"
+        }
+      ]
+    }
+  ],
+  "scope": "saved_ranks_for_score_reproduction"
+}

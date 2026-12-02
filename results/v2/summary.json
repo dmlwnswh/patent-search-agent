@@ -1,0 +1,108 @@
+{
+  "version": "v2",
+  "selected_role": "primary_experiment",
+  "queries": 100,
+  "intents": 50,
+  "judged_pairs": 844,
+  "grade_counts": {
+    "2": 100,
+    "1": 347,
+    "0": 397
+  },
+  "methods": {
+    "baseline": {
+      "run": "test/baseline.json",
+      "groups": {
+        "overall": {
+          "queries": 100,
+          "precision@5": 0.64,
+          "precision@5_defined_queries": 100,
+          "recall@5": 0.3826824564324564,
+          "recall@5_defined_queries": 100,
+          "ndcg@5": 0.6273467357543301,
+          "ndcg@5_defined_queries": 100,
+          "dcg@5": 3.522371061520039
+        },
+        "keywords": {
+          "queries": 50,
+          "precision@5": 0.732,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.451765096015096,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.7202668000313028,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 4.014655913075346
+        },
+        "sentence": {
+          "queries": 50,
+          "precision@5": 0.5479999999999999,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.31359981684981686,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.5344266714773573,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 3.030086209964732
+        }
+      }
+    },
+    "batch_reranker": {
+      "run": "test/batch_reranker.json",
+      "groups": {
+        "overall": {
+          "queries": 100,
+          "precision@5": 0.636,
+          "precision@5_defined_queries": 100,
+          "recall@5": 0.3724485653235653,
+          "recall@5_defined_queries": 100,
+          "ndcg@5": 0.7213465647553986,
+          "ndcg@5_defined_queries": 100,
+          "dcg@5": 4.117603131675303
+        },
+        "keywords": {
+          "queries": 50,
+          "precision@5": 0.688,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.4104687812187812,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.7761492115766248,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 4.383639612029359
+        },
+        "sentence": {
+          "queries": 50,
+          "precision@5": 0.584,
+          "precision@5_defined_queries": 50,
+          "recall@5": 0.3344283494283494,
+          "recall@5_defined_queries": 50,
+          "ndcg@5": 0.6665439179341723,
+          "ndcg@5_defined_queries": 50,
+          "dcg@5": 3.8515666513212454
+        }
+      }
+    }
+  },
+  "primary": "macro Precision@5; grades > 0 relevant; fixed denominator 5; all 100 questions, failures empty",
+  "secondary": "DCG@5; Recall@5 and nDCG@5 within the same 844-pair intent pool only",
+  "gain": "2^grade-1",
+  "global_recall": null,
+  "global_ndcg": null,
+  "judgment_origin": "AI:Codex",
+  "human_reviewed": false,
+  "validation_counts": {
+    "valid": 95,
+    "execution_failure": 1,
+    "invalid_output": 4
+  },
+  "citation_validation_counts": {
+    "pass": 92,
+    "not_evaluated": 5,
+    "fail": 3
+  },
+  "failed_queries": [
+    "HT02_keywords",
+    "HT16_keywords",
+    "HT17_keywords",
+    "HT27_keywords",
+    "HT35_keywords"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "test_queries": 100,
+  "test_intents": 50,
+  "query_author_counts": {
+    "조의준": 50,
+    "조아영": 50
+  },
+  "query_origin": "user-edited questions; not a recruited real-user study",
+  "judgment_origin": "AI:Codex direct source reading",
+  "human_reviewed": false,
+  "qrels_reviewer_normalization": "Actual AI judgment provenance replaces assigned human names in public copy; grades unchanged",
+  "final_grade_counts": {
+    "2": 100,
+    "1": 347,
+    "0": 397
+  },
+  "judgment_pairs": 844,
+  "pool": "intent-wise union of paired-query BM25 top10; not whole corpus",
+  "independent_human_review": false
+}

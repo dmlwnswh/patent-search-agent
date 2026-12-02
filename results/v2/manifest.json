@@ -1,0 +1,36 @@
+{
+  "version": "v2",
+  "scope": "public_v2_snapshot_with_v1_preserved",
+  "artifacts_sha256": {
+    "configuration.json": "127318f1824d6c680e92fc6b9a2d61ede52461b21e28af8d444829fcd7b07ec9",
+    "dataset_summary.json": "30201b5fd765d7dbfbde6fd1eb8c4ffb91d92bf970c53f10ca73f0432eceb80d",
+    "evaluation_cases_50.csv": "c5a8902e970235e6e22a9c811be7a65ce4b9b20596f24c9841ca5e3519743a35",
+    "qrels.csv": "e788ab8856ab981e209eab9c3ef75853bec8d6d9e129f138e54e4270abdd736e",
+    "queries.jsonl": "f5ad0b3fe8d5756258ce2446047e127d6d3a9187bac2c6ec9dcff86f30b8dcc2",
+    "README.md": "e83892629fd5d9a1f28c37b31b86d8451ef8f18ba7ecb38e572cd228cdecb8b2",
+    "summary.json": "0a699810e8bab8eb8ab7c48556a9ab2d012237aca7bac6c6a85bda84d3e5cece",
+    "test/baseline.json": "c319d5d4f55e4887d953a6a1bba41dc4246275874b6eed478c7ba825feefa006",
+    "test/batch_reranker.json": "7efba355904017066f98d2856e1ed939b1a3c6f5a66130eaf675fd03b2f403a5",
+    "v1_v2_comparison.json": "8b89c87cb82aa2473d2289f21655c710b7420b687153476ae88343368f540bbe",
+    "verify.py": "a4040a3be4ed298b2298cbc9c7ad9c436d1610e80d575ba76fea7936e8548220"
+  },
+  "source_sha256": {
+    "runs/test_v2/frozen_config.json": "e248efc7e8cd37ebd0b893267160938e376f010c5f2d47e5eee05ead18675882",
+    "runs/test_v2/evaluation/comparison.json": "ad73bdeb7b6e6afa41773e9ab524c01152c48b5e87fb6756337206e509fd2515",
+    "runs/test_v2/v05a_budget4/manifest.json": "3f716c5bb3b18ac8fee6aebde75e5e33436c546cda3e5982e13d90605cf50e6e",
+    "data/queries/test_v2.jsonl": "63c714a7a1cf82293d000fa71fa2cc380ff2c654129417423f507598cdc36751",
+    "data/qrels/test_v2.csv": "7c7d3f16d18e84c18a7d565b038b24191136ffc22d297d0b90257f1c90bdb57b",
+    "runs/test_v2/bm25_top10.json": "5983f54c391a3e872fa9537fccacb2f9d967dd2ac9e13942ba6b5d6c49b2e9e5",
+    "runs/test_v2/v05a_budget4/results.json": "ac2fdfb72eb4bba8ed7ad4db0d595921cc9e10348611921cd6fc223da3ca513e",
+    "runs/test_v2/evaluation/v1_v2_comparison.json": "ab70133a69da136b2ae81c6780c5c844655b2514cf9dac5d4b745ad95b37aafe"
+  },
+  "previous_public_files_verified_unchanged": 41,
+  "omitted": [
+    "raw patents",
+    "source quotations",
+    "model answer text",
+    "sessions and tool logs",
+    "credentials",
+    "local absolute paths"
+  ]
+}
