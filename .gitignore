@@ -25,13 +25,10 @@
 # Working forms stay local; canonical judgments are data/qrels/test_v2.csv.
 /data/qrels/test_v2_prepared.csv
 
-# Publish the five submission documents; originals are backed up under ignored tmp/.
+# Publish the two project records.
 /docs/*
 !/docs/experiments.md
 !/docs/evaluation.md
-!/docs/error_analysis.md
-!/docs/evaluation_cases_50.html
-!/docs/usage.md
 
 # Never include environments, credentials, sessions, caches, or generated logs.
 **/.venv/

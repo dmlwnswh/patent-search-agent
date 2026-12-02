@@ -57,11 +57,11 @@ data/queries/         # development.jsonl, test_v1.jsonl, test_v2.jsonl
 data/qrels/           # development.csv, test_v1.csv, test_v2.csv
 data/cases/           # v1·v2 의도별 질문 목록
 results/              # development/, v1/, v2/의 순위·설정·점수
-docs/                 # 실험 과정, 평가 방법, 오류 분석, 사용법
+docs/                 # experiments.md, evaluation.md
 docker/               # 실행 환경 점검
 ```
 
-상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md) · [오류 분석](docs/error_analysis.md) · [v2 자료](results/v2/README.md)
+상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md) · [v2 자료](results/v2/README.md)
 
 ## 설치 및 실행
 
@@ -96,7 +96,26 @@ python -m venv .venv
 
 인덱스 생성 수 분, 질문당 응답 약 1분 소요. 모델·API 상태에 따라 변동.
 
-코퍼스·인증 파일은 저장소에 미포함. Docker 실행에도 수업용 이미지·외부 볼륨·인증 경로 필요. 환경 설정은 [사용법](docs/usage.md) 참고.
+코퍼스·인증 파일은 저장소에 미포함. 코퍼스는 `document_id`와 `raw` 안의 `invention_title`·`abstract`·`claims` 필드 필요. 다른 경로는 `PATENT_CORPUS` 또는 `--corpus`로 지정.
+
+### Docker 실행·종료
+
+- Docker Desktop 및 수업용 `whwang299/lecture/nlp-2026-base:v0.1` 이미지 필요
+- 외부 볼륨 `lecture-nlp-2026-prompt_uos-home`, 인증 경로 `../.pi/subscription` 준비 필요
+- 코퍼스를 `data/corpus/patents.jsonl`에 준비한 뒤 저장소 루트에서 실행
+
+```powershell
+docker compose build
+docker compose run --rm -d --name patent-search-web -p 127.0.0.1:8766:8765 patent -m patent_search.web --host 0.0.0.0 --corpus data/corpus/patents.jsonl
+```
+
+브라우저 주소는 `http://127.0.0.1:8766`. 종료 명령:
+
+```powershell
+docker stop patent-search-web
+```
+
+검색 중 컴퓨터와 Docker 실행 필요. 질문·후보·모델 응답·검증 결과는 `runs/interactive/`에 저장. 공개 파일만으로 웹 검색·전체 모델 실험을 재현하려면 코퍼스와 위 실행 환경 추가 준비 필요.
 
 ### 저장된 결과 재채점
 
@@ -135,12 +154,12 @@ python -m venv .venv
 
 | 구분 | 판정 과정 및 범위                                                         |
 | ---- | ------------------------------------------------------------------------- |
-| v1   | 참고 50쌍과 추가 원문 판정 780쌍, 판정 결과 확인. 독립적인 복수 검토 없음 |
+| v1 | 참고 50쌍·추가 원문 판정 780쌍, 출처 `AI:Codex`. 독립적인 사람 검토 미완료 |
 | v2   | Codex 원문 판정 844쌍, `reviewer=AI:Codex`. 독립적인 사람 검토 미완료     |
 
 판정 풀: 의도별 BM25 상위 10개 합집합, v1은 기존 참고 문서 추가. 미판정은 0점과 구분, 판정표는 재정렬 모델 입력에서 제외.
 
-자료: [v1 질문](data/queries/test_v1.jsonl) · [v1 판정](data/qrels/test_v1.csv) · [v1 사례](docs/evaluation_cases_50.html) · [v2 질문](data/queries/test_v2.jsonl) · [v2 사례](data/cases/test_v2.csv) · [v2 판정](data/qrels/test_v2.csv)
+자료: [v1 질문](data/queries/test_v1.jsonl) · [v1 판정](data/qrels/test_v1.csv) · [v1 50개 의도 CSV](data/cases/test_v1.csv) · [v2 질문](data/queries/test_v2.jsonl) · [v2 50개 의도 CSV](data/cases/test_v2.csv) · [v2 판정](data/qrels/test_v2.csv)
 
 ## 평가 방법
 
@@ -275,7 +294,7 @@ v2는 실제 검색 상황에 가까운 평가를 목적으로 진행했으며,
 | v2 HT16_keywords | JSON에 값 없는 빈 키 출력, 파싱 실패로 빈 순위 처리              |
 | v2 HT33_sentence | 조회 기록에 없는 인용 ID 1개 출력, 순위 검증 통과·인용 검증 실패 |
 
-세부 사례: [오류 분석](docs/error_analysis.md). 질문 수정·v2 재평가는 구현 개선과 별도.
+세부 사례: [오류 분석](docs/experiments.md#v1-오류-분석). 질문 수정·v2 재평가는 구현 개선과 별도.
 
 ## 한계 및 개선 방향
 
