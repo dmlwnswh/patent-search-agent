@@ -8,12 +8,7 @@ dynamic = ["version"]
 description = "Patent retrieval, batch evidence review, and reproducible evaluation"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = [
-    "numpy==2.3.5",
-    "scipy==1.16.3",
-    "scikit-learn==1.7.2",
-    "threadpoolctl>=3.1,<4",
-]
+dependencies = []
 
 [project.scripts]
 patent-search = "patent_search.web:main"

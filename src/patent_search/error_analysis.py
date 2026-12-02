@@ -163,7 +163,7 @@ def main():
         writer.writeheader()
         for r in regressions:
             writer.writerow(dict(query_id=r['query_id'], baseline_p5=r['baseline']['precision@5'],
-                v05a_p5=r['patent_search.baseline']['precision@5'], **{k:r[k] for k in ['returned','status','human_related_assessed_zero','assessed_related_but_omitted']}))
+                v05a_p5=r['agent']['precision@5'], **{k:r[k] for k in ['returned','status','human_related_assessed_zero','assessed_related_but_omitted']}))
     print(json.dumps({k:v for k,v in summary.items() if k not in ['execution_failures','citation_failures','precision_regressions','ndcg_only_regressions','source_sha256']}, ensure_ascii=False))
 
 

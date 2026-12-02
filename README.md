@@ -43,7 +43,7 @@ flowchart TD
 | 모델           | OpenAI `gpt-6-luna`, thinking `low`                              |
 | 에이전트 실행  | Pi coding agent, 도구·검증 코드 구현                             |
 | 검색           | 직접 구현한 BM25, 단어·한글 문자 bigram 토큰화                   |
-| 초기 비교 실험 | NumPy, SciPy, scikit-learn을 이용한 TF-IDF·LSA                   |
+| Python 의존성 | 현재 검색·평가 코드는 표준 라이브러리만 사용 |
 | 실행 환경      | Windows PowerShell, Docker Desktop, 수업용 Linux 이미지, Node.js |
 | 테스트         | Python `unittest`, Node.js 내장 테스트 러너                      |
 
@@ -133,7 +133,7 @@ docker stop patent-search-web
 
 ```powershell
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v
-node --test src/patent_search/single_reader/harness.test.mjs src/patent_search/citation_reader/harness.test.mjs src/patent_search/reranker/harness.test.mjs src/patent_search/legacy_agent/harness.test.mjs
+node --test src/patent_search/single_reader/harness.test.mjs src/patent_search/citation_reader/harness.test.mjs src/patent_search/reranker/harness.test.mjs
 ```
 
 합성 데이터와 모의 모델 응답을 이용한 도구·출력·인용·웹 경로 검증. 실제 모델 API 호출 없음.

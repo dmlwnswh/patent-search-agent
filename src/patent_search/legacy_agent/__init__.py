@@ -1,1 +1,0 @@
-"""Patent search project components."""

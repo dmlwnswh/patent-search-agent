@@ -36,7 +36,7 @@ def main(start_server=False):
 def check_api(client, base):
     request = Request(base + "/api/search", data=json.dumps({"question": "타액 속 유전자로 혈관 노화를 예측하는 기술을 찾아줘"}).encode(), headers={"Content-Type": "application/json"})
     response = json.load(client.open(request, timeout=30))
-    assert len(response["hits"]) == 5 and response["trace"]
+    assert len(response["hits"]) == 5 and response["method"] == "bm25_mixed"
     hit = response["hits"][0]
     document = json.load(client.open(base + "/api/document/" + hit["document_id"], timeout=10))
     assert hit["excerpt"]["text"] in document[hit["excerpt"]["field"]]

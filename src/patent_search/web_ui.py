@@ -4,7 +4,6 @@ import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import unquote
-from threadpoolctl import threadpool_limits
 from patent_search.baseline import PatentEngine
 from patent_search.settings import corpus_path
 
@@ -85,10 +84,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--method", choices=["patent_search.baseline", "bm25_word", "bm25_mixed", "tfidf", "lsa"], default="bm25_mixed")
+    parser.add_argument("--method", choices=["bm25_word", "bm25_mixed"], default="bm25_mixed")
     parser.add_argument("--corpus", type=Path, default=corpus_path())
-    parser.add_argument("--selection", type=Path)
     args = parser.parse_args()
-    with threadpool_limits(limits=1):
-        engine = PatentEngine(args.corpus, args.selection, args.method)
-        serve(engine, args.port, args.host)
+    engine = PatentEngine(args.corpus, method=args.method)
+    serve(engine, args.port, args.host)

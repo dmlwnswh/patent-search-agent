@@ -12,7 +12,11 @@
 
 초기 LLM 출력은 추천 순위 없이 설명·인용만 제공. 10개 질문 중 9개 파싱, 인용 21개 중 4개 검증 통과. 이후 추천 순위와 원문 조회 기록·호출 한도 검증 추가.
 
-초기 비교 코드는 [compare_retrievers.py](../src/patent_search/compare_retrievers.py)와 [synthetic_benchmark.py](../src/patent_search/synthetic_benchmark.py)에 유지. 실행에는 로컬 파일럿 코퍼스와 초기 질문·임시 판정 자료 필요. 초기 LLM의 응답·인용 검증 코드는 [legacy_agent](../src/patent_search/legacy_agent/runner.py)에 포함.
+현재 [compare_retrievers.py](../src/patent_search/compare_retrievers.py)는 BM25 18개 설정 탐색만 제공. 개발에서 고른 단어형·혼합 토큰화 두 설정을 테스트에 적용하며, 로컬 파일럿 코퍼스와 기존 질문·임시 판정 자료 필요.
+
+TF-IDF·LSA·규칙 기반 반복 검색과 초기 LLM 실행·임시 판정 생성 코드는 제출본에서 제외. 위 30회 실험과 초기 LLM 결과는 당시 기록이며, 전체 초기 실험 재실행에는 Git 이력의 코드와 당시 입력 자료 필요. 당시 NumPy·SciPy·scikit-learn은 벡터 검색에 사용했으며 현재 실행 의존성에서는 제외.
+
+문서별 조회·인용 위치 개선·배치 재정렬 코드는 개선 전후 비교를 위해 유지. 저장된 개발·v1·v2 순위와 점수 재채점은 현재 코드로 가능.
 
 ## 문서별 조회의 문제점
 

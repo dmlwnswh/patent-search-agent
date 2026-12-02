@@ -1,4 +1,2 @@
-numpy==2.3.5
-scipy==1.16.3
-scikit-learn==1.7.2
-threadpoolctl>=3.1,<4
+# Python runtime uses only the standard library.
+# Package installation uses the build requirements declared in pyproject.toml.

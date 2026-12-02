@@ -1,19 +1,11 @@
-"""Compare pilot retrieval methods, selecting configurations on development data."""
-import os
-os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
-os.environ.setdefault("OMP_NUM_THREADS", "1")
+"""Search the 18 BM25 settings and evaluate development-selected configurations."""
 import argparse
 import csv
 import json
 import platform
 import time
 from pathlib import Path
-import numpy
-import scipy
-import sklearn
-from threadpoolctl import threadpool_limits
 from patent_search.retrieval import BM25, load_corpus, sha256
-from patent_search.models import VectorIndex, SearchAgent, execute
 from patent_search.metrics import evaluate, load_qrels
 
 
@@ -51,7 +43,13 @@ def run(corpus_path, benchmark, output):
 
     def trial(family, name, model, config, queries=dev, split="development", qrels=judgments):
         start = time.perf_counter()
-        results = execute(model, queries, family, 10)
+        results = []
+        for query in queries:
+            query_started = time.perf_counter()
+            hits = model.search(query["text"], 10)
+            results.append({"query_id": query["query_id"], "intent_id": query["intent_id"],
+                            "input_type": query["input_type"], "query": query["text"], "hits": hits,
+                            "latency_ms": (time.perf_counter() - query_started) * 1000})
         result = {"method": family, "config": {**config, "top_k": 10},
                   "corpus_sha256": corpus_hash, "corpus_documents": len(records),
                   "queries_sha256": dev_hash if split == "development" else sha256(test_path),
@@ -82,29 +80,7 @@ def run(corpus_path, benchmark, output):
                 config = {"k1": k1, "b": b, "tokenizer": tokenizer}
                 model = BM25(records, **config)
                 trial("bm25_" + tokenizer, f"bm25_{tokenizer}_k{k1}_b{b}", model, config)
-    vectors = {}
-    for dim in (64, 128, 256):
-        start = time.perf_counter()
-        vector = VectorIndex(records, dim)
-        vectors[dim] = vector
-        print(f"Fitted LSA dimensions={dim} in {time.perf_counter()-start:.2f}s", flush=True)
-        trial("lsa", f"lsa_d{dim}", vector, {"dimensions": dim, "max_features": 40000,
-              "tokenizer": "mixed", "random_state": 20261129})
-
-    class TfidfSearch:
-        def __init__(self, index):
-            self.index = index
-        def search(self, query, top_k):
-            return self.index.search(query, top_k, "tfidf")
-    vector = models["lsa"]
-    trial("tfidf", "tfidf", TfidfSearch(vector), {"tokenizer": "mixed", "max_features": 40000})
-    for count in (0, 3, 5):
-        model = SearchAgent(records, models["bm25_mixed"], vector, feedback_terms=count)
-        trial("patent_search.baseline", f"agent_feedback{count}", model,
-              {"feedback_terms": count, "max_rounds": 2, "rrf_constant": 60,
-               "bm25": selected["bm25_mixed"]["config"], "lsa_dimensions": vector.dimensions,
-               "controller": "rules_not_llm"})
-    # This file is committed to disk BEFORE test queries/judgments are loaded or scored.
+    # Freeze development choices before reading test questions or judgments.
     selection = {"selection_split": "development", "selection_metric": "SILVER macro nDCG@5",
                  "tie_breaks": "Recall@5, Precision@5, then earlier enumerated config",
                  "test_tuning": False, "methods": selected,
@@ -121,8 +97,7 @@ def run(corpus_path, benchmark, output):
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader(); writer.writerows(rows)
     write_json(output / "environment.json", {"python": platform.python_version(),
-        "numpy": numpy.__version__, "scipy": scipy.__version__, "sklearn": sklearn.__version__,
-        "threads": 1, "status": "All metrics use automatic lexical silver judgments, not human gold"})
+        "methods": "BM25 word and mixed only", "status": "All metrics use automatic lexical silver judgments, not human gold"})
     print(f"Finished {len(rows)} configurations/split runs; results: {output}", flush=True)
 
 
@@ -130,7 +105,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--corpus", type=Path, default=Path("data/patent_search_pilot/patents.jsonl"))
     parser.add_argument("--benchmark", type=Path, default=Path("data/patent_search_benchmark_v01"))
-    parser.add_argument("--output", type=Path, default=Path("runs/patent_experiment_v01"))
+    parser.add_argument("--output", type=Path, default=Path("runs/bm25_comparison"))
     args = parser.parse_args()
-    with threadpool_limits(limits=1):
-        run(args.corpus, args.benchmark, args.output)
+    run(args.corpus, args.benchmark, args.output)
