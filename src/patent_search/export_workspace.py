@@ -16,7 +16,7 @@ DIRECTORIES = ['src', 'data/patent_search_pilot',
 def build(root, output):
     if output.exists():
         raise ValueError('Use a new ZIP filename')
-    relative_files = list(ROOT_FILES) + ['docs/initial_project_plan.md']
+    relative_files = list(ROOT_FILES) + ['docs/experiments.md']
     for directory in DIRECTORIES:
         base = root / directory
         if not base.is_dir():

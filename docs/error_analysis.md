@@ -13,7 +13,7 @@
 
 HT12는 “후보 조회 또는 원문 검토 불완전”이라는 기존 요약보다 원인을 구체화할 수 있다. 도구 결과의 실행 오류가 아니라 **중복 호출로 인한 계획 실패**다. 검증을 완화하면 미조회 문서까지 검토했다는 출력을 받아들이게 되므로 이번 결과는 수정하지 않는다.
 
-근거: `runs/final_test_20261201/v05a_budget4/` 아래 두 질문의 `.validation.json`, HT02의 `.stderr.txt`, HT12의 `logs/HT12_keywords/*.jsonl`. 조회 호출의 실제 줄 번호는 분석 JSON의 `execution_failures[].calls[].source`에 기록했다.
+근거: `runs/final_test_20261201/v05a_budget4/` 아래 두 질문의 `.validation.json`, HT02의 `.stderr.txt`, HT12의 `logs/HT12_keywords/*.jsonl`. 조회 호출의 실제 줄 번호는 로컬 분석 JSON의 `execution_failures[].calls[].source`에 기록했다.
 
 ## 2. 인용 검증 실패 9개
 
@@ -117,9 +117,11 @@ HT20의 판정 2점 문서 `kr20137014349b1`은 BM25 1위에서 배치 재정렬
 
 ## 근거·재현
 
+아래 원문·로그·세부 분석 파일은 로컬 보관 자료이며 공개 저장소에는 포함하지 않는다.
+
 - 전체 세부 분석·문서별 판정/모델 추정·로그 줄 번호·입력 해시: `runs/final_test_20261201/error_analysis_20261201/analysis.json`
 - P@5 하락 13질문 표: 같은 폴더의 `precision_regressions.csv`
 - 재현 코드: `src/patent_search/error_analysis.py` (기존 분석 폴더는 덮어쓰지 않음)
-- 최종 결과: `docs/benchmark_results.md`
+- 최종 결과: [실험 결과](experiments.md#6-최종-테스트-결과)
 
 분석에 읽은 최종 결과·판정·로그·답변·검증 파일의 SHA-256을 기록하고, 분석 종료 시 그대로인지 다시 확인했다. 최종 모델·프롬프트·순위·판정·점수는 변경하지 않았다.

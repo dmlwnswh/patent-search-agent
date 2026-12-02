@@ -6,6 +6,14 @@
 
 이 체험 페이지는 BM25 후보 10개를 배치 재정렬 에이전트가 원문 검토해 최대 5개 추천한다. 관련 후보가 적으면 적게 반환할 수 있다. 인용 검증에 실패한 경우 화면에 알리며, 모델 실행 실패를 BM25 결과로 대체하지 않는다. 새로운 질문에 대한 관련도 점수를 자동으로 확정하지 않는다.
 
+## 실행 환경
+
+공개 저장소에는 원본 특허가 없다. 웹 검색은 로컬의 `data/corpus/patents.jsonl`을 사용하며 `PATENT_CORPUS` 환경 변수 또는 `--corpus`로 다른 경로를 지정할 수 있다. 코퍼스에는 기존 검색기가 읽는 document_id와 원문 필드가 필요하다. 저장 결과 재채점에는 코퍼스나 모델 인증이 필요하지 않다.
+
+Docker Compose는 수업용 `whwang299/lecture/nlp-2026-base:v0.1` 이미지, `lecture-nlp-2026-prompt_uos-home` 외부 볼륨, 별도로 준비한 `../.pi/subscription` 인증 경로를 전제로 한다. 인증 파일은 공개 저장소에 포함하지 않는다. 환경을 준비한 뒤 `docker compose build`로 실행 이미지를 만든다. 이 구성은 빈 PC에서 공개 파일만 받아 전체 검색 실험을 즉시 재현하는 환경은 아니다.
+
+Python 패키지 설치와 코퍼스·Pi 실행 환경을 직접 준비했다면 `python -m patent_search.web --corpus data/corpus/patents.jsonl --port 8766`으로 실행할 수 있다. 기존 `python -m patent_search.web_ui`는 초기 검색 비교용 웹 진입점이다.
+
 ## 실행·종료
 
 프로젝트 폴더의 PowerShell에서 실행한다. 같은 이름의 체험 컨테이너가 이미 켜져 있다면 브라우저로 바로 접속한다.

@@ -8,7 +8,6 @@
 !/compose.yaml
 !/pyproject.toml
 !/requirements.txt
-!/CHANGELOG.md
 !/docker/
 !/src/
 !/tests/
@@ -28,25 +27,13 @@
 /reports/*
 !/reports/project_report.docx
 
-# Retain date-stamped historical documents locally, outside the maintained layout.
+# Publish the five submission documents; originals are backed up under ignored tmp/.
 /docs/*
-!/docs/citation_validation.md
-!/docs/initial_evaluation_plan.md
-!/docs/evaluation_protocol.md
+!/docs/experiments.md
+!/docs/evaluation.md
 !/docs/error_analysis.md
-!/docs/benchmark_results.md
-!/docs/benchmark_plan.md
-!/docs/improvement_plan.md
-!/docs/initial_project_plan.md
-!/docs/project_status.md
-!/docs/baseline_comparison.md
-!/docs/reranker_design.md
-!/docs/usage.md
-!/docs/development_results.md
-!/docs/publishing.md
-!/docs/project_structure.md
-!/docs/experiment_history.md
 !/docs/evaluation_cases_50.html
+!/docs/usage.md
 
 # Never include environments, credentials, sessions, caches, or generated logs.
 **/.venv/
