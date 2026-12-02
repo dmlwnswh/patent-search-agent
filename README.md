@@ -53,10 +53,10 @@ flowchart TD
 src/patent_search/     # 검색기, 원문 조회 도구, 재정렬·검증, 웹 화면
 tests/                # Python 테스트
 scripts/              # Docker 관리 스크립트
-data/queries/         # 개발·테스트 질문과 v2 수정 원본
-data/qrels/           # 개발·v1 관련도 판정
-results/              # 개발 실험과 v1 순위·설정·점수
-  v2/                 # 수정 질문, AI 판정, 순위, 점수, 재검증 도구
+data/queries/         # development.jsonl, test_v1.jsonl, test_v2.jsonl
+data/qrels/           # development.csv, test_v1.csv, test_v2.csv
+data/cases/           # v1·v2 의도별 질문 목록
+results/              # development/, v1/, v2/의 순위·설정·점수
 docs/                 # 실험 과정, 평가 방법, 오류 분석, 사용법
 docker/               # 실행 환경 점검
 ```
@@ -101,11 +101,11 @@ python -m venv .venv
 ### 저장된 결과 재채점
 
 ```powershell
-# 개발 실험 및 v1 결과
+# 개발·v1·v2 전체
 .\.venv\Scripts\python.exe -m patent_search.verify_results
 
 # 질문 수정 후 v2 결과
-.\.venv\Scripts\python.exe results/v2/verify.py
+.\.venv\Scripts\python.exe -m patent_search.verify_results --version v2
 ```
 
 저장 순위 재채점으로, 검색·모델 재실행과 구분. 원본 코퍼스·인증·모델 호출 불필요.
@@ -140,7 +140,7 @@ python -m venv .venv
 
 판정 풀: 의도별 BM25 상위 10개 합집합, v1은 기존 참고 문서 추가. 미판정은 0점과 구분, 판정표는 재정렬 모델 입력에서 제외.
 
-자료: [v1 질문](data/queries/test.jsonl) · [v1 판정](data/qrels/test.csv) · [v1 사례](docs/evaluation_cases_50.html) · [v2 질문](results/v2/queries.jsonl) · [v2 사례](results/v2/evaluation_cases_50.csv) · [v2 판정](results/v2/qrels.csv)
+자료: [v1 질문](data/queries/test_v1.jsonl) · [v1 판정](data/qrels/test_v1.csv) · [v1 사례](docs/evaluation_cases_50.html) · [v2 질문](data/queries/test_v2.jsonl) · [v2 사례](data/cases/test_v2.csv) · [v2 판정](data/qrels/test_v2.csv)
 
 ## 평가 방법
 
