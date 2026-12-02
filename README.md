@@ -53,8 +53,6 @@ LLM에 허용한 도구는 `get_candidates`와 `read_patents` 두 개. 후보 �
 
 ## 저장소 구조
 
-주요 공개 파일. 원본 실험 로그·임시 파일 제외.
-
 ```text
 .
 ├── src/patent_search/
@@ -93,10 +91,10 @@ LLM에 허용한 도구는 `get_candidates`와 `read_patents` 두 개. 후보 �
 
 ### 환경 준비
 
-Python 3.11 이상, PowerShell 기준. `<저장소-URL>`은 공개 후 실제 GitHub 주소로 교체할 자리다. 이미 내려받은 폴더에서는 설치 명령부터 실행한다.
+Python 3.11 이상, PowerShell 기준.
 
 ```powershell
-git clone "<저장소-URL>" patent-search-agent
+git clone https://github.com/dmlwnswh/patent-search-agent patent-search-agent
 cd patent-search-agent
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -e .
@@ -110,48 +108,10 @@ python -m venv .venv
 
 원본 특허·모델 연결 없이 개발 4개 조건과 테스트 2개 조건을 재채점한다. 파일 해시와 기준 점수가 일치하면 `"status": "verified"` 및 조건별 지표 출력.
 
-### 웹에서 질문하기
-
-추가 준비 사항:
-
-- Docker Desktop과 `Dockerfile`에 지정한 수업 이미지에 대한 접근
-- 기존 수업용 볼륨 `lecture-nlp-2026-prompt_uos-home`과 Pi 실행 환경
-- Pi에 설정된 OpenAI 인증: `compose.yaml`은 프로젝트 상위의 `.pi/subscription`을 컨테이너의 `/auth`에 연결한다.
-- 원본 코퍼스 `data/corpus/patents.jsonl`
-
-환경변수는 `compose.yaml`에서 지정하며 `.env` 로더는 사용하지 않는다. 로컬 실행 경로 설정은 `PATENT_CORPUS`(코퍼스), `PATENT_PI`(Pi 실행 파일). 인증정보는 저장소에 포함하지 않는다.
-
-실험 코퍼스: 49,787건. 정식 배포 URL·재배포 조건 미확인으로 원본은 공개 대상에서 제외했다. 아래 해시는 동일 코퍼스인지 대조하기 위한 값이며, 원본과 수업 환경은 별도 준비가 필요함.
-
-```text
-b82a0c0f3751be88cc36ca5cc646971e6739dab6eda273a6692b4d45eb99d6d6
-```
-
-수업 환경에서 웹 실행:
-
-```powershell
-docker compose build patent
-docker compose run --rm -d --name patent-search-web -p 127.0.0.1:8766:8765 patent -m patent_search.web --host 0.0.0.0
-```
-
-[로컬 검색 화면](http://127.0.0.1:8766)의 질문 입력 예시:
-
-```text
-해양구조물의 오일 채취장비에 바닷물과 청수를 자동으로 바꿔가며
-공급하고 싶은데, 이런 급수 제어 시스템이 있을까?
-```
-
-출력: 최대 5개의 특허 ID·제목, 관련 조건 설명, 원문 인용과 인용 검증 상태. 위 질문의 저장된 최종 테스트 결과는 `kr20130065839a` 1건이며 새 실행 결과는 달라질 수 있다. 답변·조회 로그·검증 결과 저장 위치는 `runs/interactive/`.
-
-종료:
-
-```powershell
-docker stop patent-search-web
-```
-
 ## 평가데이터
 
-**50개 사례 목록:** [질문·정답 HTML](docs/evaluation_cases_50.html) · [50행 CSV](data/evaluation_cases_50.csv). HT01~HT50의 단어형·문장형 질문과 관련 특허 등급을 의도별로 묶은 열람용 자료. CSV는 GitHub에서 열람할 수 있다. HTML은 다운로드한 뒤 브라우저에서 연다. 공개 평가 원본은 `data/queries/test.jsonl`과 `data/qrels/test.csv`.
+**50개 사례 목록:** [질문·정답 HTML](docs/evaluation_cases_50.html) · [50행 CSV](data/evaluation_cases_50.csv).
+HT01~HT50의 단어형·문장형 질문과 관련 특허 등급을 의도별로 묶은 열람용 자료
 
 짧은 키워드 입력과 기술 조건을 풀어 쓴 문장 입력의 검색 성능을 비교하기 위한 데이터.
 
@@ -160,16 +120,14 @@ docker stop patent-search-web
 | 개발        |        10 |   20 |            182 |
 | 최종 테스트 |        50 |  100 |            830 |
 
-최종 테스트는 **직접 작성한 검색 의도 50개 × 단어형·문장형 2종 = 100질문**으로 구성했다. 같은 의도의 두 질문은 짝을 이루므로 독립된 100개 사례가 아니다.
+최종 테스트: **직접 작성한 검색 의도 50개 × 단어형·문장형 2종 = 100질문**으로 구성
 
 작성 과정:
 
 1. 기술 분류별로 참고 특허를 선정하고 작성 양식 준비. 문서 선정·양식 생성에는 스크립트 사용.
 2. 원천 특허를 읽고 검색 의도와 단어형·문장형 질문을 직접 작성·수정.
-3. AI 예비 검토에서 지적한 두 질문의 의미 차이를 작성자가 검토하고 조건 조정.
+3. 예비 검토에서 지적한 두 질문의 의미 차이를 작성자가 검토하고 조건 조정.
 4. 질문을 JSONL로 변환하고 개발·테스트 분리.
-
-초기 AI 작성 질문과 자동 관련도 판정은 구현 점검용으로만 사용했으며 최종 평가에서 제외했다. 작성 기록 요약은 [dataset_summary.json](results/dataset_summary.json) 참고.
 
 질문: `data/queries/`의 JSONL. `test.jsonl` 예시:
 
@@ -211,9 +169,10 @@ docker stop patent-search-web
 
 주 지표 **P@5** = 상위 5칸의 관련 문서 수 / 5. 관련도 1·2를 관련 문서로 세며 추천 수가 부족해도 분모는 5. 실행·순위 검증 실패는 빈 순위·0점으로 평균에 포함한다.
 
-보조 지표는 **풀 Recall@5·풀 nDCG@5**. Recall의 분모와 nDCG의 이상적 순위는 각각 개발 182쌍·테스트 830쌍의 고정 판정 풀 기준이며, nDCG 이득은 `2^등급−1`이다. 전체 코퍼스의 전역 지표가 아니다. 질문별 산술 평균으로 집계하고 미판정은 0점과 구분한다.
+보조 지표는 **풀 Recall@5·풀 nDCG@5**. Recall의 분모와 nDCG의 이상적 순위는 각각 개발 182쌍·테스트 830쌍의 고정 판정 풀 기준이며, nDCG 이득은 `2^등급−1`이다.
 
-상세 설정: [configuration.json](results/configuration.json). 평가 규칙과 변경 이력: [평가 프로토콜](docs/evaluation_protocol.md).
+상세 설정: [configuration.json](results/configuration.json).
+평가 규칙과 변경 이력: [평가 프로토콜](docs/evaluation_protocol.md).
 
 ## 실험 결과
 
@@ -266,7 +225,8 @@ P@5가 하락한 정상 실행 11질문은 모두 추천 수가 5개 미만이�
 
 개발 점수는 최종 출력 형식으로 완료한 실행 기준이며 중단한 시도의 답변은 섞지 않았다. 배치 조회와 출력 형식을 함께 바꿨으므로 개별 변경의 효과를 분리한 결과는 아니다. 테스트 분석 후 설정 변경·점수 교체 없이 원래 결과를 보존했다.
 
-구현·중단 이력: [배치 재정렬 설계](docs/reranker_design.md). 두 인용 오류 사례의 재검증: [인용 검증 결과](docs/citation_validation.md).
+구현·중단 이력: [배치 재정렬 설계](docs/reranker_design.md).
+두 인용 오류 사례의 재검증: [인용 검증 결과](docs/citation_validation.md).
 
 ## 한계 및 개선 방향
 
