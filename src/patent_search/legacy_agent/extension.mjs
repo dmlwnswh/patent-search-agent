@@ -1,4 +1,4 @@
-// Load explicitly: pi -e ./src/patent_search/legacy_extension.mjs
+// Load explicitly: pi -e ./src/patent_search/legacy_agent/extension.mjs
 import { appendFileSync, mkdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -61,7 +61,7 @@ export default function (pi) {
       query: { type: 'string', minLength: 1, maxLength: 2000 },
       top_k: { type: 'integer', minimum: 1, maximum: 10 }
     }, required: ['query'], additionalProperties: false },
-    execute: execute('search')
+    execute: execute('patent_search.retrieval')
   });
   pi.registerTool({
     name: 'read_patent', label: 'Read patent source',

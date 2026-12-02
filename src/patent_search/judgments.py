@@ -1,4 +1,4 @@
-"""Prepare blinded human forms and score the fixed final-test pool; never infer labels."""
+"""Build review forms and score the fixed final-test judgment pool."""
 import argparse
 import csv
 import json
@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from patent_search.metrics import metrics
-from patent_search.evaluation import assess, load_judgments
+from patent_search.evaluation import assess
 from patent_search.benchmark.protocol import test_queries
 from patent_search.retrieval import sha256
 

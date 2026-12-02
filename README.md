@@ -61,7 +61,7 @@ docs/                 # experiments.md, evaluation.md
 docker/               # 실행 환경 점검
 ```
 
-상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md) · [v2 자료](results/v2/README.md)
+상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md) · [v2 결과](results/v2/summary.json)
 
 ## 설치 및 실행
 
@@ -128,6 +128,15 @@ docker stop patent-search-web
 ```
 
 저장 순위 재채점으로, 검색·모델 재실행과 구분. 원본 코퍼스·인증·모델 호출 불필요.
+
+### 구현 테스트
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+node --test src/patent_search/single_reader/harness.test.mjs src/patent_search/citation_reader/harness.test.mjs src/patent_search/reranker/harness.test.mjs src/patent_search/legacy_agent/harness.test.mjs
+```
+
+합성 데이터와 모의 모델 응답을 이용한 도구·출력·인용·웹 경로 검증. 실제 모델 API 호출 없음.
 
 ## 평가데이터
 

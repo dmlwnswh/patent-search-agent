@@ -1,6 +1,5 @@
 """Serve patent search with batch evidence review on a local web page."""
 import argparse
-import json
 import os
 import shutil
 import subprocess

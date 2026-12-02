@@ -1,8 +1,7 @@
-"""Run the frozen 100-query final test with the unchanged batch-reranking model/tools; retain failures as empty rankings in results.json."""
+"""Run the fixed 100-query test, keeping failed questions as empty rankings."""
 import argparse
 import json
 import os
-import re
 import shutil
 import subprocess
 import sys

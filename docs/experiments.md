@@ -12,6 +12,8 @@
 
 초기 LLM 출력은 추천 순위 없이 설명·인용만 제공. 10개 질문 중 9개 파싱, 인용 21개 중 4개 검증 통과. 이후 추천 순위와 원문 조회 기록·호출 한도 검증 추가.
 
+초기 비교 코드는 [compare_retrievers.py](../src/patent_search/compare_retrievers.py)와 [synthetic_benchmark.py](../src/patent_search/synthetic_benchmark.py)에 유지. 실행에는 로컬 파일럿 코퍼스와 초기 질문·임시 판정 자료 필요. 초기 LLM의 응답·인용 검증 코드는 [legacy_agent](../src/patent_search/legacy_agent/runner.py)에 포함.
+
 ## 문서별 조회의 문제점
 
 검색 1회 이후 문서마다 원문 조회 호출 필요. 호출 한도 4회에서는 최대 3건만 조회 가능해 상위 5칸을 채우기 어려운 구조.

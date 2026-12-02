@@ -36,6 +36,8 @@ v1·v2 관련도 출처는 공개 CSV와 기록에 따라 `AI:Codex`로 표기. 
 
 초기 AI 생성 질문·규칙 기반 임시 판정은 예비 실험용. 세부 과정은 [실험 기록](experiments.md) 참고.
 
+작성 보조 코드: [원문 카드 준비](../src/patent_search/prepare_queries.py) · [초기 BM25 탐색·빈 작성 양식](../src/patent_search/prepare_experiments.py) · [AI 질문 예시](../src/patent_search/query_examples.py). 초기 예시 생성은 로컬 원문 카드가 필요하며, 공개 질문·판정표 재채점과는 별도.
+
 ## 관련도 판정과 판정 풀
 
 | 등급 | 기준                                                        |

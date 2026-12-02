@@ -1,4 +1,4 @@
-"""Tune only on dev; freeze selections; evaluate selected methods on held-out intent drafts."""
+"""Compare pilot retrieval methods, selecting configurations on development data."""
 import os
 os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 os.environ.setdefault("OMP_NUM_THREADS", "1")
@@ -51,8 +51,7 @@ def run(corpus_path, benchmark, output):
 
     def trial(family, name, model, config, queries=dev, split="development", qrels=judgments):
         start = time.perf_counter()
-        method = "patent_search.baseline" if family == "patent_search.baseline" else family
-        results = execute(model, queries, method, 10)
+        results = execute(model, queries, family, 10)
         result = {"method": family, "config": {**config, "top_k": 10},
                   "corpus_sha256": corpus_hash, "corpus_documents": len(records),
                   "queries_sha256": dev_hash if split == "development" else sha256(test_path),

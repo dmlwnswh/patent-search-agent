@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Run development prompts in isolated, stdin-closed Pi sessions; record immutable manifests."""
-import argparse,hashlib,json,os,subprocess,sys,time
+"""Run the early development agent and record answers, tool logs, and citations."""
+import argparse,hashlib,json,os,subprocess,time
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 def sha(p):

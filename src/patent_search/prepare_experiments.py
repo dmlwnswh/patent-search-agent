@@ -1,4 +1,4 @@
-"""Audit evaluation readiness and run three DEV-only SILVER baseline settings."""
+"""Run pilot development BM25 settings and create blank question authoring forms."""
 import argparse
 import csv
 import json

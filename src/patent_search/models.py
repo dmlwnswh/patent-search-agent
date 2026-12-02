@@ -7,7 +7,7 @@ import numpy as np
 from sklearn.decomposition import TruncatedSVD
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.preprocessing import normalize
-from patent_search.retrieval import BM25, FIELDS, best_excerpt, tokenize
+from patent_search.retrieval import FIELDS, best_excerpt, tokenize
 
 
 # General vocabulary, fixed before held-out execution; no target IDs or relevance labels.
