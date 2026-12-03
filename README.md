@@ -14,38 +14,56 @@ NLP 수업 기말 프로젝트. 한국어 기술 설명으로 관련 특허와 �
 
 ```mermaid
 flowchart TD
-    A[한국어 질문] --> B[BM25 상위 10개 후보 검색]
-    B --> C[get_candidates: 후보 목록 확인]
-    C --> D[read_patents: 최대 5문서씩 원문 조회]
-    D --> E[LLM: 후보별 관련도 판단 및 최대 5개 추천]
-    E --> F[하네스: 출력·조회 기록·인용 검증]
-    F --> G[추천 특허와 원문 근거 출력]
+    Q["사용자 질문"] --> B["BM25 검색"]
+    DB[("특허 데이터<br/>49,787건")] --> B
+    B --> C["후보 특허 10개"]
+
+    subgraph H["Agent Harness (Pi)"]
+        direction TB
+        L["LLM Agent"]
+        T["후보 목록 조회 · 원문 배치 조회"]
+        L <-->|Tool Calling| T
+        L --> R["관련도 판단 및 재정렬"]
+        R --> V["출력 및 인용 검증"]
+    end
+
+    C --> L
+    V --> O["최종 추천 특허 (최대 5개)<br/>원문 근거 및 추천 이유"]
+
+    classDef retrieval fill:#e8f0fe,stroke:#6b91c8,color:#1e3a5f
+    classDef agent fill:#e8e5f5,stroke:#9986c4,color:#403364
+    classDef output fill:#e0f2e9,stroke:#65a88a,color:#245b42
+
+    class B,C retrieval
+    class L,T,R,V agent
+    class O output
+    style H fill:none,stroke:#9986c4,stroke-dasharray:5 3
 ```
 
-- 후보 목록 1회, 최대 5문서씩 배치 조회 2회가 기본 흐름
-- 후보별 관련도 0·1·2점 판단, 후보 번호로 추천 목록 출력
-- 허용 도구·호출 횟수·필수 조회 기록·JSON·인용 문구와 위치 검증
-- 원문은 필드별 최대 600자와 다음 구간 위치 제공. 필드 전체 조회 조건 없음
+1. **Retrieval**: BM25로 상위 10개 후보 특허 검색
+2. **Reranking**: LLM이 초록·청구항을 조회하고 관련도 판단
+3. **Validation**: 호출 기록, 출력 형식 및 인용 근거 검증
 
-| 주요 모듈                            | 역할                  |
-| ------------------------------------ | --------------------- |
-| `retrieval.py`                       | BM25 검색             |
-| `reranker/`                          | 배치 조회·재정렬·검증 |
-| `single_reader/`, `citation_reader/` | 문서별 조회·인용 개선 |
-| `evaluation.py`, `metrics.py`        | 검색 지표 계산        |
-| `web.py`, `web_ui.py`                | 로컬 웹 화면          |
+에이전트는 질문당 최대 4회 도구를 호출할 수 있으며,
+한 번에 최대 5개 특허의 원문을 조회한다.
 
-## 사용 기술
+### 주요 구성 요소
 
-| 구분          | 기술                                                             |
-| ------------- | ---------------------------------------------------------------- |
-| 언어          | Python 3.11 이상, JavaScript ES Modules                          |
-| 모델          | OpenAI `gpt-6-luna`, thinking `low`                              |
-| 에이전트 실행 | Pi coding agent, 도구·검증 코드 구현                             |
-| 검색          | 직접 구현한 BM25, 단어·한글 문자 bigram 토큰화                   |
-| Python 의존성 | 현재 검색·평가 코드는 표준 라이브러리만 사용                     |
-| 실행 환경     | Windows PowerShell, Docker Desktop, 수업용 Linux 이미지, Node.js |
-| 테스트        | Python `unittest`, Node.js 내장 테스트 러너                      |
+| 구성 요소      | 역할                                        |
+| -------------- | ------------------------------------------- |
+| BM25 Retrieval | 전체 특허에서 상위 10개 후보 검색           |
+| LLM Agent      | 원문 검토, 관련도 판단 및 재정렬            |
+| Custom Tools   | 후보 목록 및 특허 원문 조회                 |
+| Harness        | 도구 호출 제한, 실행 기록 관리 및 결과 검증 |
+| Validation     | 후보 번호, JSON 형식, 인용 근거 검증        |
+
+### 동작 방식
+
+- BM25로 검색한 상위 10개 특허를 후보로 고정
+- LLM은 후보 목록을 조회하고 최대 5문서씩 초록·청구항을 검토
+- 도구 호출은 질문당 최대 4회로 제한
+- 후보별 관련도를 0·1·2점으로 판단하고 최대 5개 특허를 추천
+- 하네스에서 출력 형식, 원문 조회 기록 및 인용 근거를 검증
 
 ## 저장소 구조
 
@@ -67,7 +85,7 @@ docker/               # 실행 환경 점검
 
 ### 설치
 
-PowerShell, Python 3.11 이상 기준.
+PowerShell, Python 3.11 이상 기준
 
 ```powershell
 git clone https://github.com/dmlwnswh/patent-search-agent patent-search-agent
@@ -94,10 +112,6 @@ python -m venv .venv
 - ‘특허 원문 보기’에서 전체 초록·청구항 확인
 - 인용 오류 안내, 모델 실행 실패 시 BM25 추천으로 대체 없음
 
-인덱스 생성 수 분, 질문당 응답 약 1분 소요. 모델·API 상태에 따라 변동.
-
-코퍼스·인증 파일은 저장소에 미포함. 코퍼스는 `document_id`와 `raw` 안의 `invention_title`·`abstract`·`claims` 필드 필요. 다른 경로는 `PATENT_CORPUS` 또는 `--corpus`로 지정.
-
 ### Docker 실행·종료
 
 - Docker Desktop 및 수업용 `whwang299/lecture/nlp-2026-base:v0.1` 이미지 필요
@@ -115,8 +129,6 @@ docker compose run --rm -d --name patent-search-web -p 127.0.0.1:8766:8765 paten
 docker stop patent-search-web
 ```
 
-검색 중 컴퓨터와 Docker 실행 필요. 질문·후보·모델 응답·검증 결과는 `runs/interactive/`에 저장. 공개 파일만으로 웹 검색·전체 모델 실험을 재현하려면 코퍼스와 위 실행 환경 추가 준비 필요.
-
 ### 저장된 결과 재채점
 
 ```powershell
@@ -127,8 +139,6 @@ docker stop patent-search-web
 .\.venv\Scripts\python.exe -m patent_search.verify_results --version v2
 ```
 
-저장 순위 재채점으로, 검색·모델 재실행과 구분. 원본 코퍼스·인증·모델 호출 불필요.
-
 ### 구현 테스트
 
 ```powershell
@@ -136,11 +146,7 @@ docker stop patent-search-web
 node --test src/patent_search/single_reader/harness.test.mjs src/patent_search/citation_reader/harness.test.mjs src/patent_search/reranker/harness.test.mjs
 ```
 
-합성 데이터와 모의 모델 응답을 이용한 도구·출력·인용·웹 경로 검증. 실제 모델 API 호출 없음.
-
 ## 평가데이터
-
-검색 의도별 단어형·문장형 질문 작성, 두 질문에 공통 관련도 판정 적용.
 
 | 구분            | 검색 의도 | 질문 | 관련도 판정 쌍 |
 | --------------- | --------: | ---: | -------------: |
@@ -153,20 +159,18 @@ node --test src/patent_search/single_reader/harness.test.mjs src/patent_search/c
 3. v2에서 기존 문장 구조·특허 중심 표현을 실제 검색에 사용할 법한 표현으로 직접 수정
 4. 수정 질문으로 BM25 후보 재생성, Codex로 원문을 읽고 관련도 재판정
 
-문서 선정·작성 양식·JSONL 변환에 스크립트·AI 보조 활용. 초기 AI 생성 질문·규칙 판정은 예비 실험용. v2는 HT01~HT50 질문 쌍을 유지한 수정본으로 실제 검색 로그는 아님.
-
 | 등급 | 기준                                                       |
 | ---- | ---------------------------------------------------------- |
 | 2    | 질문의 대상·문제와 핵심 기술 수단이 모두 관련됨            |
 | 1    | 일부 핵심 요소는 관련되지만 주요 조건 전체를 만족하지 않음 |
 | 0    | 핵심 조건과 무관함                                         |
 
-| 구분 | 판정 과정 및 범위                                                          |
-| ---- | -------------------------------------------------------------------------- |
-| v1   | 참고 50쌍·추가 원문 판정 780쌍, 출처 `AI:Codex`. 독립적인 사람 검토 미완료 |
-| v2   | Codex 원문 판정 844쌍, `reviewer=AI:Codex`. 독립적인 사람 검토 미완료      |
+| 구분 | 판정 과정 및 범위                                   |
+| ---- | --------------------------------------------------- |
+| v1   | 참고 50쌍·추가 원문 판정 780쌍, `reviewer=AI:Codex` |
+| v2   | Codex 원문 판정 844쌍, `reviewer=AI:Codex`.         |
 
-판정 풀: 의도별 BM25 상위 10개 합집합, v1은 기존 참고 문서 추가. 미판정은 0점과 구분, 판정표는 재정렬 모델 입력에서 제외.
+판정 풀: 의도별 BM25 상위 10개 합집합
 
 자료: [v1 질문](data/queries/test_v1.jsonl) · [v1 판정](data/qrels/test_v1.csv) · [v1 50개 의도 CSV](data/cases/test_v1.csv) · [v2 질문](data/queries/test_v2.jsonl) · [v2 50개 의도 CSV](data/cases/test_v2.csv) · [v2 판정](data/qrels/test_v2.csv)
 
@@ -202,7 +206,7 @@ Recall·nDCG는 의도별 판정 풀 기준, 전체 코퍼스 지표와 구분. 
 
 ### 문서별 조회와 배치 조회 비교
 
-개발 20질문, 관련도 판정 182쌍 기준.
+개발 20질문, 관련도 판정 182쌍 기준
 
 | 방법        | 호출 한도 |   P@5 | 풀 Recall@5 | 풀 nDCG@5 | 평균 추천 수 |
 | ----------- | --------: | ----: | ----------: | --------: | -----------: |
