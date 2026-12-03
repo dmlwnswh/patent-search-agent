@@ -2,7 +2,8 @@
 
 ## 프로젝트 소개
 
-NLP 수업 기말 프로젝트. 한국어 기술 설명으로 관련 특허와 원문 근거를 찾는 검색 에이전트 구현.
+자연어처리 기말 프로젝트
+한국어 기술 설명으로 관련 특허와 원문 근거를 찾는 검색 에이전트 구현
 
 - 제목·초록·청구항을 이용한 BM25 검색
 - LLM을 이용한 후보 특허의 초록·청구항 검토 및 재정렬
@@ -28,7 +29,7 @@ flowchart TD
     end
 
     C --> L
-    V --> O["최종 추천 특허 (최대 5개)<br/>원문 근거 및 추천 이유"]
+    V --> O["최종 추천 특허"]
 
     classDef retrieval fill:#e8f0fe,stroke:#6b91c8,color:#1e3a5f
     classDef agent fill:#e8e5f5,stroke:#9986c4,color:#403364
@@ -79,7 +80,7 @@ docs/                 # experiments.md, evaluation.md
 docker/               # 실행 환경 점검
 ```
 
-상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md) · [v2 결과](results/v2/summary.json)
+상세 기록: [실험 과정](docs/experiments.md) · [평가 방법](docs/evaluation.md)
 
 ## 설치 및 실행
 
@@ -96,15 +97,11 @@ python -m venv .venv
 
 ### 웹 검색
 
-- 원본 코퍼스: `data/corpus/patents.jsonl`, `--corpus`로 경로 지정
-- Node.js·Pi·OpenAI 모델 인증 필요
-- Pi 실행 파일은 `PATH` 또는 `PATENT_PI`에 지정
-
 ```powershell
 .\.venv\Scripts\python.exe -m patent_search.web --corpus data/corpus/patents.jsonl --port 8766
 ```
 
-`http://127.0.0.1:8766` 접속 후 질문 입력.
+`http://127.0.0.1:8766` 접속 후 질문 입력
 
 > 입력 예: 바닷물과 담수의 공급을 자동으로 전환하는 해양구조물 기술을 찾고 싶어.
 
@@ -114,29 +111,15 @@ python -m venv .venv
 
 ### Docker 실행·종료
 
-- Docker Desktop 및 수업용 `whwang299/lecture/nlp-2026-base:v0.1` 이미지 필요
-- 외부 볼륨 `lecture-nlp-2026-prompt_uos-home`, 인증 경로 `../.pi/subscription` 준비 필요
-- 코퍼스를 `data/corpus/patents.jsonl`에 준비한 뒤 저장소 루트에서 실행
-
 ```powershell
 docker compose build
 docker compose run --rm -d --name patent-search-web -p 127.0.0.1:8766:8765 patent -m patent_search.web --host 0.0.0.0 --corpus data/corpus/patents.jsonl
 ```
 
-브라우저 주소는 `http://127.0.0.1:8766`. 종료 명령:
+종료 명령:
 
 ```powershell
 docker stop patent-search-web
-```
-
-### 저장된 결과 재채점
-
-```powershell
-# 개발·v1·v2 전체
-.\.venv\Scripts\python.exe -m patent_search.verify_results
-
-# 질문 수정 후 v2 결과
-.\.venv\Scripts\python.exe -m patent_search.verify_results --version v2
 ```
 
 ### 구현 테스트
